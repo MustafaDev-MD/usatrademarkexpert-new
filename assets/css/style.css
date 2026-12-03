@@ -2005,7 +2005,7 @@ textarea.form-control {
    ============================================================ */
 
 .ms-footer {
-    background: var(--ms-navy);
+    background: var(--ms-navy-700);
     color: #FFE6D8;
     padding: 4rem 0 1.6rem;
 }
