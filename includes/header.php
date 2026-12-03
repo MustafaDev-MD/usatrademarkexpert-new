@@ -3,9 +3,10 @@
 
 require_once __DIR__ . '/site-config.php';
 $activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
+$servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehensive-search.php', 'trademark-monitoring.php', 'office-action-response.php', 'trademark-renewal.php', 'international-registration.php', 'copyright-registration.php'];
 ?>
 <body data-page="<?= site_escape($pageName) ?>">
-    <div class="d-none d-lg-block" style="background:#A91812;color:#fff;font-size:.85rem;">
+    <div class="d-none d-lg-block" style="background:#FFC56B;color:#5D2706;font-size:.85rem;">
         <div class="container d-flex justify-content-between align-items-center py-2">
             <div class="d-flex align-items-center gap-3">
                 <span class="d-inline-flex align-items-center gap-2">
@@ -26,7 +27,7 @@ $activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
                 </span>
             </div>
             <div class="d-flex align-items-center gap-3">
-                <a href="tel:+14243672040" class="d-inline-flex align-items-center gap-2" style="color:#e4e1f2;">
+                <a href="tel:+14243672040" class="d-inline-flex align-items-center gap-2" style="color:#5D2706;">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 3 5a1 1 0 0 1 1-1z"/>
                     </svg>
@@ -57,7 +58,7 @@ $activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
             <div class="collapse navbar-collapse" id="navMain">
                 <ul class="navbar-nav mx-auto align-items-lg-center">
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle<?= in_array($activePage, $servicePages, true) ? ' active' : '' ?>" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Services
                         </a>
                         <ul class="dropdown-menu">
@@ -175,9 +176,8 @@ $activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
                                     </span>
                                 </a>
                             </li>
-                            <?php if (false): ?>
                             <li>
-                                <a class="dropdown-item" href="international-registration.php">
+                                <a class="dropdown-item<?= $activePage === 'international-registration.php' ? ' active' : '' ?>" href="international-registration.php"<?= $activePage === 'international-registration.php' ? ' aria-current="page"' : '' ?>>
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <circle cx="12" cy="12" r="9"/>
@@ -195,7 +195,6 @@ $activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
                                     </span>
                                 </a>
                             </li>
-                            <?php endif; ?>
                             <li>
                                 <a class="dropdown-item" href="copyright-registration.php">
                                     <span class="di-ic">

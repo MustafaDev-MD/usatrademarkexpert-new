@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 ?>
 
@@ -190,22 +191,22 @@ declare(strict_types=1);
                         </div>
                     </div>
                     <?php if (false): ?>
-                    <div class="howto-step">
-                        <div class="howto-num">
-                            04
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                04
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Protect &amp; monitor
+                                </h4>
+                                <p>
+                                    We provide guidance through the application process and help you understand the next steps after filing.
+                                </p>
+                            </div>
                         </div>
-                        <div class="howto-body">
-                            <h4>
-                                Protect &amp; monitor
-                            </h4>
-                            <p>
-                                We provide guidance through the application process and help you understand the next steps after filing.
-                            </p>
-                        </div>
-                    </div>
                     <?php endif; ?>
                 </div>
-                <a href="trademark-registration.php" class="btn btn-primary btn-lg btn-icon reveal d2">
+                <a href="trademark-registration.php" class="btn btn-primary btn-lg btn-icon howto-cta reveal d2">
                     Begin step one
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />
@@ -424,222 +425,222 @@ declare(strict_types=1);
 <!-- <?php endif; ?> -->
 <!-- ================= STATS ================= -->
 <?php if (false): ?>
-<section class="section-tight">
-    <div class="container">
-        <div class="stat-band reveal">
-            <div class="row g-4">
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            <span class="counter" data-count="12000" data-suffix="+">
-                                0
-                            </span>
-                        </div>
-                        <div class="stat-lbl">
-                            Brands protected
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            <span class="counter" data-count="98" data-suffix="%">
-                                0
-                            </span>
-                        </div>
-                        <div class="stat-lbl">
-                            Approval success rate
+    <section class="section-tight">
+        <div class="container">
+            <div class="stat-band reveal">
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                <span class="counter" data-count="12000" data-suffix="+">
+                                    0
+                                </span>
+                            </div>
+                            <div class="stat-lbl">
+                                Brands protected
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            $
-                            <span class="counter" data-count="35">
-                                0
-                            </span>
-                        </div>
-                        <div class="stat-lbl">
-                            Starting service fee
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                <span class="counter" data-count="98" data-suffix="%">
+                                    0
+                                </span>
+                            </div>
+                            <div class="stat-lbl">
+                                Approval success rate
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            <span class="counter" data-count="4.9" data-decimals="1">
-                                0
-                            </span>
-                            ★
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                $
+                                <span class="counter" data-count="35">
+                                    0
+                                </span>
+                            </div>
+                            <div class="stat-lbl">
+                                Starting service fee
+                            </div>
                         </div>
-                        <div class="stat-lbl">
-                            Average customer rating
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                <span class="counter" data-count="4.9" data-decimals="1">
+                                    0
+                                </span>
+                                ★
+                            </div>
+                            <div class="stat-lbl">
+                                Average customer rating
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <!-- ================= WHY CHOOSE US ================= -->
 <?php if (false): ?>
-<section class="section" id="why">
-    <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-6 reveal">
-                <div class="feature-media p-4 p-md-5" style="background:linear-gradient(160deg,rgba(11,0,81,.68),rgba(11,0,81,.55)),url('assets/img/usatrademark-old/home/browse.png') center/cover;">
-                    <div class="guarantee" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);">
-                        <span class="g-ic">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
-                                <path d="M9 12l2 2 4-4" />
-                            </svg>
-                        </span>
-                        <div>
-                            <h4 style="color:#fff;margin-bottom:.2rem;">
-                                100% Satisfaction Guarantee
-                            </h4>
-                            <p class="mb-0" style="color:#c9d7ee;font-size:.94rem;">
-                                If we make a filing error, we'll fix it and cover the re-filing fee. Simple as that.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="row g-3 mt-3">
-                        <div class="col-6">
-                            <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
-                                <div class="stat-num" style="font-size:1.8rem;">
-                                    48h
-                                </div>
-                                <div class="stat-lbl">
-                                    Average filing time
-                                </div>
+    <section class="section" id="why">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 reveal">
+                    <div class="feature-media p-4 p-md-5" style="background:linear-gradient(160deg,rgba(55,39,30,.78),rgba(55,39,30,.62)),url('assets/img/usatrademark-old/home/browse.png') center/cover;">
+                        <div class="guarantee" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);">
+                            <span class="g-ic">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                    <path d="M9 12l2 2 4-4" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h4 style="color:#fff;margin-bottom:.2rem;">
+                                    100% Satisfaction Guarantee
+                                </h4>
+                                <p class="mb-0" style="color:#FFE6D8;font-size:.94rem;">
+                                    If we make a filing error, we'll fix it and cover the re-filing fee. Simple as that.
+                                </p>
                             </div>
                         </div>
-                        <div class="col-6">
-                            <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
-                                <div class="stat-num" style="font-size:1.8rem;">
-                                    1:1
-                                </div>
-                                <div class="stat-lbl">
-                                    Attorney access
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
-                                <div class="stat-num" style="font-size:1.8rem;">
-                                    24/7
-                                </div>
-                                <div class="stat-lbl">
-                                    Brand monitoring
+                        <div class="row g-3 mt-3">
+                            <div class="col-6">
+                                <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
+                                    <div class="stat-num" style="font-size:1.8rem;">
+                                        48h
+                                    </div>
+                                    <div class="stat-lbl">
+                                        Average filing time
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-6">
-                            <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
-                                <div class="stat-num" style="font-size:1.8rem;">
-                                    $0
+                            <div class="col-6">
+                                <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
+                                    <div class="stat-num" style="font-size:1.8rem;">
+                                        1:1
+                                    </div>
+                                    <div class="stat-lbl">
+                                        Attorney access
+                                    </div>
                                 </div>
-                                <div class="stat-lbl">
-                                    Hidden fees
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
+                                    <div class="stat-num" style="font-size:1.8rem;">
+                                        24/7
+                                    </div>
+                                    <div class="stat-lbl">
+                                        Brand monitoring
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-3 rounded-4 h-100" style="background:rgba(255,255,255,.06);">
+                                    <div class="stat-num" style="font-size:1.8rem;">
+                                        $0
+                                    </div>
+                                    <div class="stat-lbl">
+                                        Hidden fees
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="reveal d1">
-                    <span class="section-eyebrow">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M8 4h8v4a4 4 0 0 1-8 0z" />
-                            <path d="M8 6H5a3 3 0 0 0 3 3" />
-                            <path d="M16 6h3a3 3 0 0 1-3 3" />
-                            <path d="M12 12v4" />
-                            <path d="M9 20h6" />
-                            <path d="M10 16h4" />
-                        </svg>
-                        Why USA Trademark Expert
-                    </span>
-                    <h2 class="section-title">
-                        The confidence of a law firm, the ease of software
-                    </h2>
-                </div>
-                <div class="mt-4">
-                    <div class="mini-feature reveal d1">
-                        <span class="mf-ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <circle cx="9" cy="8" r="3.5" />
-                                <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
-                                <path d="M16 5.2a3.5 3.5 0 0 1 0 6.6" />
-                                <path d="M17.5 20a6.5 6.5 0 0 0-3-5.5" />
+                <div class="col-lg-6">
+                    <div class="reveal d1">
+                        <span class="section-eyebrow">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M8 4h8v4a4 4 0 0 1-8 0z" />
+                                <path d="M8 6H5a3 3 0 0 0 3 3" />
+                                <path d="M16 6h3a3 3 0 0 1-3 3" />
+                                <path d="M12 12v4" />
+                                <path d="M9 20h6" />
+                                <path d="M10 16h4" />
                             </svg>
+                            Why USA Trademark Expert
                         </span>
-                        <div>
-                            <h4>
-                                Real trademark attorneys
-                            </h4>
-                            <p>
-                                Every filing is reviewed by a licensed attorney — not just a form-filler.
-                            </p>
-                        </div>
+                        <h2 class="section-title">
+                            The confidence of a law firm, the ease of software
+                        </h2>
                     </div>
-                    <div class="mini-feature reveal d2">
-                        <span class="mf-ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
-                            </svg>
-                        </span>
-                        <div>
-                            <h4>
-                                Faster, transparent process
-                            </h4>
-                            <p>
-                                A guided online flow with flat-fee pricing. You always see the government fee separately, upfront.
-                            </p>
+                    <div class="mt-4">
+                        <div class="mini-feature reveal d1">
+                            <span class="mf-ic">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="9" cy="8" r="3.5" />
+                                    <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
+                                    <path d="M16 5.2a3.5 3.5 0 0 1 0 6.6" />
+                                    <path d="M17.5 20a6.5 6.5 0 0 0-3-5.5" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>
+                                    Real trademark attorneys
+                                </h4>
+                                <p>
+                                    Every filing is reviewed by a licensed attorney — not just a form-filler.
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="mini-feature reveal d3">
-                        <span class="mf-ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" />
-                                <circle cx="12" cy="12" r="3" />
-                            </svg>
-                        </span>
-                        <div>
-                            <h4>
-                                Protection that continues
-                            </h4>
-                            <p>
-                                We monitor for infringers and track renewal deadlines so your registration never lapses.
-                            </p>
+                        <div class="mini-feature reveal d2">
+                            <span class="mf-ic">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>
+                                    Faster, transparent process
+                                </h4>
+                                <p>
+                                    A guided online flow with flat-fee pricing. You always see the government fee separately, upfront.
+                                </p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="mini-feature reveal d4">
-                        <span class="mf-ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
-                                <rect x="2.5" y="13" width="4" height="6" rx="1.5" />
-                                <rect x="17.5" y="13" width="4" height="6" rx="1.5" />
-                                <path d="M20 19a4 4 0 0 1-4 3h-2" />
-                            </svg>
-                        </span>
-                        <div>
-                            <h4>
-                                Support that actually answers
-                            </h4>
-                            <p>
-                                Talk to a real specialist by phone, chat, or email throughout your entire filing.
-                            </p>
+                        <div class="mini-feature reveal d3">
+                            <span class="mf-ic">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>
+                                    Protection that continues
+                                </h4>
+                                <p>
+                                    We monitor for infringers and track renewal deadlines so your registration never lapses.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="mini-feature reveal d4">
+                            <span class="mf-ic">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+                                    <rect x="2.5" y="13" width="4" height="6" rx="1.5" />
+                                    <rect x="17.5" y="13" width="4" height="6" rx="1.5" />
+                                    <path d="M20 19a4 4 0 0 1-4 3h-2" />
+                                </svg>
+                            </span>
+                            <div>
+                                <h4>
+                                    Support that actually answers
+                                </h4>
+                                <p>
+                                    Talk to a real specialist by phone, chat, or email throughout your entire filing.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <!-- ================= PRICING ================= -->
 <section class="section bg-soft" id="pricing">
@@ -657,7 +658,7 @@ declare(strict_types=1);
                 Transparent pricing
             </span>
             <h2 class="section-title">
-                Trademark Packages for Every Stage
+                Clear Packages, Complete Protection
             </h2>
             <p class="section-lede mx-auto">
                 Choose the level of legal support and filing expertise that matches your business goals.
@@ -688,7 +689,7 @@ declare(strict_types=1);
                     <div class="price-gov">
                         + USPTO filing fees
                     </div>
-                                        <ul class="price-feats">
+                    <ul class="price-feats">
                         <li>
                             <strong>
                                 Federal Database Direct-Hit Search
@@ -706,7 +707,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php" class="btn btn-outline-navy w-100">
+                    <a href="trademark-registration.php#apply" class="btn btn-outline-navy w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -735,7 +736,7 @@ declare(strict_types=1);
                     <div class="price-gov">
                         + USPTO filing fees
                     </div>
-                                        <ul class="price-feats">
+                    <ul class="price-feats">
                         <li>
                             <strong>
                                 1-on-1 Attorney Consultation
@@ -753,7 +754,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php" class="btn btn-primary w-100">
+                    <a href="trademark-registration.php#apply" class="btn btn-primary w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -782,7 +783,7 @@ declare(strict_types=1);
                     <div class="price-gov">
                         + USPTO filing fees
                     </div>
-                                        <ul class="price-feats">
+                    <ul class="price-feats">
                         <li>
                             <strong>
                                 1-Hour Attorney Session
@@ -808,7 +809,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php" class="btn btn-outline-navy w-100">
+                    <a href="trademark-registration.php#apply" class="btn btn-outline-navy w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -824,405 +825,403 @@ declare(strict_types=1);
 </section>
 <!-- ================= STAND OUT ================= -->
 <?php if (false): ?>
-<section class="section">
-    <div class="container">
-        <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" />
-                </svg>
-                The difference
-            </span>
-            <h2 class="section-title">
-                What makes USA Trademark Expert stand out
-            </h2>
-            <p class="section-lede mx-auto">
-                See how our approach compares with the typical DIY or budget filing service.
-            </p>
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" />
+                    </svg>
+                    The difference
+                </span>
+                <h2 class="section-title">
+                    What makes USA Trademark Expert stand out
+                </h2>
+                <p class="section-lede mx-auto">
+                    See how our approach compares with the typical DIY or budget filing service.
+                </p>
+            </div>
+            <div class="table-responsive reveal">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>
+                                What you get
+                            </th>
+                            <th class="center">
+                                Typical filing service
+                            </th>
+                            <th class="center">
+                                USA Trademark Expert
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Trademark search
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                Basic paid lookup
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Free direct-hit + comprehensive options
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Scope of service
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                Filing only
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Search, filing, monitoring &amp; response
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Attorney involvement
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                Rarely included
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Reviewed by licensed attorneys
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Coverage
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                U.S. only
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        U.S. plus 130+ countries
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Process
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                Long and unclear
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Simple guided online flow
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Pricing
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                Hidden add-ons
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Transparent, all fees shown upfront
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>
+                                    Ongoing protection
+                                </strong>
+                            </td>
+                            <td class="center" style="color:var(--ms-muted);">
+                                You're on your own
+                            </td>
+                            <td class="center">
+                                <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M20 6L9 17l-5-5" />
+                                    </svg>
+                                    <span style="color:var(--ms-ink);">
+                                        Monitoring &amp; renewal reminders
+                                    </span>
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
-        <div class="table-responsive reveal">
-            <table class="compare-table">
-                <thead>
-                    <tr>
-                        <th>
-                            What you get
-                        </th>
-                        <th class="center">
-                            Typical filing service
-                        </th>
-                        <th class="center">
-                            USA Trademark Expert
-                        </th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>
-                            <strong>
-                                Trademark search
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            Basic paid lookup
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Free direct-hit + comprehensive options
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Scope of service
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            Filing only
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Search, filing, monitoring &amp; response
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Attorney involvement
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            Rarely included
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Reviewed by licensed attorneys
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Coverage
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            U.S. only
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    U.S. plus 130+ countries
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Process
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            Long and unclear
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Simple guided online flow
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Pricing
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            Hidden add-ons
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Transparent, all fees shown upfront
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <strong>
-                                Ongoing protection
-                            </strong>
-                        </td>
-                        <td class="center" style="color:var(--ms-muted);">
-                            You're on your own
-                        </td>
-                        <td class="center">
-                            <span class="d-inline-flex align-items-center gap-2" style="color:var(--ms-green);font-weight:600;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M20 6L9 17l-5-5" />
-                                </svg>
-                                <span style="color:var(--ms-ink);">
-                                    Monitoring &amp; renewal reminders
-                                </span>
-                            </span>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <!-- ================= SERVICES ================= -->
 <?php if (false): ?>
-<section class="section bg-soft" id="services">
-    <div class="container">
-        <div class="row align-items-end mb-5">
-            <div class="col-lg-7 reveal">
-                <span class="section-eyebrow">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
-                        <path d="M9 12l2 2 4-4" />
-                    </svg>
-                    Our services
-                </span>
-                <h2 class="section-title">
-                    Everything your brand needs, in one place
-                </h2>
-            </div>
-            <div class="col-lg-5 reveal d1">
-                <p class="section-lede">
-                    From your first search to lifelong protection, USA Trademark Expert covers every stage of the trademark lifecycle.
-                </p>
-            </div>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-                <a href="trademark-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <section class="section bg-soft" id="services">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-lg-7 reveal">
+                    <span class="section-eyebrow">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
                             <path d="M9 12l2 2 4-4" />
                         </svg>
-                    </div>
-                    <h3>
-                        Trademark Registration
-                    </h3>
-                    <p>
-                        File your mark with the USPTO, guided end-to-end.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
+                        Our services
                     </span>
-                </a>
+                    <h2 class="section-title">
+                        Everything your brand needs, in one place
+                    </h2>
+                </div>
+                <div class="col-lg-5 reveal d1">
+                    <p class="section-lede">
+                        From your first search to lifelong protection, USA Trademark Expert covers every stage of the trademark lifecycle.
+                    </p>
+                </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-                <a href="trademark-search.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="11" cy="11" r="7" />
-                            <path d="M21 21l-4.3-4.3" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Free Trademark Search
-                    </h3>
-                    <p>
-                        A fast direct-hit check before you commit.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <a href="comprehensive-search.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="12" cy="12" r="9" />
-                            <circle cx="12" cy="12" r="5" />
-                            <circle cx="12" cy="12" r="1.4" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Comprehensive Search
-                    </h3>
-                    <p>
-                        Deep federal, state & common-law clearance.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <a href="trademark-monitoring.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 12l7-4" />
-                            <circle cx="12" cy="12" r="9" />
-                            <path d="M12 12l0-9" />
-                            <path d="M12 12a6 6 0 1 0 6 6" opacity=".55" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Trademark Monitoring
-                    </h3>
-                    <p>
-                        24/7 watch service that flags copycats.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <a href="office-action-response.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
-                            <path d="M14 3v5h5" />
-                            <path d="M9 13h6" />
-                            <path d="M9 17h6" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Office Action Response
-                    </h3>
-                    <p>
-                        Attorney-drafted replies to USPTO refusals.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <a href="trademark-renewal.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M3 12a9 9 0 0 1 15-6.7L21 8" />
-                            <path d="M21 3v5h-5" />
-                            <path d="M21 12a9 9 0 0 1-15 6.7L3 16" />
-                            <path d="M3 21v-5h5" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Trademark Renewal
-                    </h3>
-                    <p>
-                        Never miss a maintenance or renewal deadline.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-            <?php if (false): ?>
-<div class="col-md-6 col-lg-4">
-                <a href="international-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="12" cy="12" r="9" />
-                            <path d="M3 12h18" />
-                            <path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z" />
-                        </svg>
-                    </div>
-                    <h3>
-                        International Registration
-                    </h3>
-                    <p>
-                        Protect your brand in 130+ countries.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
-            </div>
-<?php endif; ?>
-            <div class="col-md-6 col-lg-4">
-                <a href="copyright-registration.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M7 7h4v6a4 4 0 0 1-4 4" />
-                            <path d="M15 7h4v6a4 4 0 0 1-4 4" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Copyright Registration
-                    </h3>
-                    <p>
-                        Protect your original creative works.
-                    </p>
-                    <span class="card-link">
-                        Learn more
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14" />
-                            <path d="M13 6l6 6-6 6" />
-                        </svg>
-                    </span>
-                </a>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <a href="trademark-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Trademark Registration
+                        </h3>
+                        <p>
+                            File your mark with the USPTO, guided end-to-end.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="trademark-search.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="7" />
+                                <path d="M21 21l-4.3-4.3" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Free Trademark Search
+                        </h3>
+                        <p>
+                            A fast direct-hit check before you commit.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="comprehensive-search.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="12" cy="12" r="1.4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Comprehensive Search
+                        </h3>
+                        <p>
+                            Deep federal, state & common-law clearance.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="trademark-monitoring.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 12l7-4" />
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 12l0-9" />
+                                <path d="M12 12a6 6 0 1 0 6 6" opacity=".55" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Trademark Monitoring
+                        </h3>
+                        <p>
+                            24/7 watch service that flags copycats.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="office-action-response.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                                <path d="M14 3v5h5" />
+                                <path d="M9 13h6" />
+                                <path d="M9 17h6" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Office Action Response
+                        </h3>
+                        <p>
+                            Attorney-drafted replies to USPTO refusals.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="trademark-renewal.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M3 12a9 9 0 0 1 15-6.7L21 8" />
+                                <path d="M21 3v5h-5" />
+                                <path d="M21 12a9 9 0 0 1-15 6.7L3 16" />
+                                <path d="M3 21v-5h5" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Trademark Renewal
+                        </h3>
+                        <p>
+                            Never miss a maintenance or renewal deadline.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="international-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M3 12h18" />
+                                <path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z" />
+                            </svg>
+                        </div>
+                        <h3>
+                            International Registration
+                        </h3>
+                        <p>
+                            Protect your brand in 130+ countries.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <a href="copyright-registration.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 7h4v6a4 4 0 0 1-4 4" />
+                                <path d="M15 7h4v6a4 4 0 0 1-4 4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Copyright Registration
+                        </h3>
+                        <p>
+                            Protect your original creative works.
+                        </p>
+                        <span class="card-link">
+                            Learn more
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <!-- ================= TESTIMONIALS ================= -->
 <section class="section" id="reviews">
@@ -1240,112 +1239,112 @@ declare(strict_types=1);
             </h2>
         </div>
         <?php if (false): ?>
-        <div class="row g-4 g-lg-5 align-items-center mb-5 reveal">
-            <div class="col-lg-5">
-                <div class="hero-photo" style="aspect-ratio:4/3.2;">
-                    <img src="assets/photo.php?p=founder-c&w=800" alt="Sofia Lin, USA Trademark Expert customer" loading="lazy">
-                </div>
+            <div class="row g-4 g-lg-5 align-items-center mb-5 reveal">
+                <div class="col-lg-5">
+                    <div class="hero-photo" style="aspect-ratio:4/3.2;">
+                        <img src="assets/photo.php?p=founder-c&w=800" alt="Sofia Lin, USA Trademark Expert customer" loading="lazy">
+                    </div>
 
-            </div>
-            <div class="col-lg-7">
-                <div class="tst-stars" style="font-size:1.25rem;">
-                    ★★★★★
                 </div>
-                <p class="section-title" style="font-size:clamp(1.45rem,2.4vw,2.05rem);font-weight:500;line-height:1.32;margin:.5rem 0 1.2rem;">
-                    “USA Trademark Expert felt like having a trademark attorney on speed dial. They protected the brand I spent years building — and made it feel effortless.”
-                </p>
-                <div class="tst-who">
-                    <span class="tst-avatar">
-                        SL
-                    </span>
-                    <div>
-                        <div class="tst-name">
-                            Sofia Lin
-                        </div>
-                        <div class="tst-role">
-                            Founder, Meridian Goods
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="tst-card reveal d1">
-                    <div class="tst-stars">
+                <div class="col-lg-7">
+                    <div class="tst-stars" style="font-size:1.25rem;">
                         ★★★★★
                     </div>
-                    <p>
-                        “USA Trademark Expert made trademarking painless. The attorney caught a conflict I never would have spotted and saved my filing fee.”
+                    <p class="section-title" style="font-size:clamp(1.45rem,2.4vw,2.05rem);font-weight:500;line-height:1.32;margin:.5rem 0 1.2rem;">
+                        “USA Trademark Expert felt like having a trademark attorney on speed dial. They protected the brand I spent years building — and made it feel effortless.”
                     </p>
                     <div class="tst-who">
                         <span class="tst-avatar">
-                            AT
+                            SL
                         </span>
                         <div>
                             <div class="tst-name">
-                                Ava Thompson
+                                Sofia Lin
                             </div>
                             <div class="tst-role">
-                                Founder, Bloom & Co
+                                Founder, Meridian Goods
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="tst-card reveal d2">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “I filed my brand in a weekend. The dashboard kept me updated and the monitoring alerts give me real peace of mind.”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            DR
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Daniel Reyes
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="tst-card reveal d1">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “USA Trademark Expert made trademarking painless. The attorney caught a conflict I never would have spotted and saved my filing fee.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                AT
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Ava Thompson
+                                </div>
+                                <div class="tst-role">
+                                    Founder, Bloom & Co
+                                </div>
                             </div>
-                            <div class="tst-role">
-                                CEO, Voltage
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tst-card reveal d2">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “I filed my brand in a weekend. The dashboard kept me updated and the monitoring alerts give me real peace of mind.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                DR
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Daniel Reyes
+                                </div>
+                                <div class="tst-role">
+                                    CEO, Voltage
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tst-card reveal d3">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “Worth every dollar. When we got an office action, their team drafted the response and it was approved first try.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                PN
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Priya Nair
+                                </div>
+                                <div class="tst-role">
+                                    Owner, Kindred Studio
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="tst-card reveal d3">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “Worth every dollar. When we got an office action, their team drafted the response and it was approved first try.”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            PN
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Priya Nair
-                            </div>
-                            <div class="tst-role">
-                                Owner, Kindred Studio
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
         <?php endif; ?>
         <div class="row justify-content-center reveal">
             <div class="col-lg-9">
                 <div class="card-ms">
                     <h3 class="mb-3">Understand Your Service Before You Start</h3>
-                    <p class="mb-3">USA Trademark Expert provides informational tools and administrative document support. An inquiry or package selection does not create an attorney-client relationship. Confirm any attorney involvement, the provider, and engagement terms separately before relying on legal advice or representation. Government agencies decide whether to approve an application.</p>
+                    <p class="mb-3">USA Trademark Expert provides informational tools and administrative document support. An inquiry or package selection does not create an attorney-client relationship. Confirm any attorney involvement, the provider and engagement terms separately before relying on legal advice or representation. Government agencies decide whether to approve an application.</p>
                     <a href="terms.php">Review the service terms</a>
                 </div>
             </div>
@@ -1354,6 +1353,103 @@ declare(strict_types=1);
 </section>
 <!-- ================= TRADEMARK VS COPYRIGHT ================= -->
 <?php if (false): ?>
+    <section class="section bg-soft">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v18" />
+                        <path d="M6 21h12" />
+                        <path d="M3 8l3-4 3 4" />
+                        <path d="M15 8l3-4 3 4" />
+                        <path d="M3 8a3 3 0 0 0 6 0" />
+                        <path d="M15 8a3 3 0 0 0 6 0" />
+                    </svg>
+                    Know the difference
+                </span>
+                <h2 class="section-title">
+                    Trademark vs. copyright
+                </h2>
+                <p class="section-lede mx-auto">
+                    They protect different things. Many businesses need both — here's how they compare.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card-ms h-100 reveal d1">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Trademark
+                        </h3>
+                        <p>
+                            Protects the identifiers that set your brand apart in the marketplace.
+                        </p>
+                        <ul class="ticklist mt-3">
+                            <li>
+                                Covers brand names, logos, slogans, and product names
+                            </li>
+                            <li>
+                                Secured by filing an application with the USPTO
+                            </li>
+                            <li>
+                                Stays in force as long as it's used and renewed (every 10 years)
+                            </li>
+                        </ul>
+                        <a href="trademark-registration.php" class="card-link mt-2">
+                            Register a trademark
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card-ms h-100 reveal d2">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 7h4v6a4 4 0 0 1-4 4" />
+                                <path d="M15 7h4v6a4 4 0 0 1-4 4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Copyright
+                        </h3>
+                        <p>
+                            Protects the original creative works you author and fix in a tangible form.
+                        </p>
+                        <ul class="ticklist mt-3">
+                            <li>
+                                Covers writing, art, music, film, photography, and software
+                            </li>
+                            <li>
+                                Exists automatically on creation — registration makes it enforceable
+                            </li>
+                            <li>
+                                Generally lasts the author's lifetime plus 70 years
+                            </li>
+                        </ul>
+                        <a href="copyright-registration.php" class="card-link mt-2">
+                            Register a copyright
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
+<?php render_component('brand-protection'); ?>
+
 <section class="section bg-soft">
     <div class="container">
         <div class="text-center mb-5 reveal">
@@ -1366,39 +1462,27 @@ declare(strict_types=1);
                     <path d="M3 8a3 3 0 0 0 6 0" />
                     <path d="M15 8a3 3 0 0 0 6 0" />
                 </svg>
-                Know the difference
+                Why USA Trademark Expert?
             </span>
             <h2 class="section-title">
-                Trademark vs. copyright
+                Why USA Trademark Expert?
             </h2>
             <p class="section-lede mx-auto">
-                They protect different things. Many businesses need both — here's how they compare.
+                We simplify USPTO trademark registration. From initial search to final filing, we protect your brand every step of the way.
             </p>
         </div>
-        <div class="row g-4">
+        <div class="row g-4 d-flex align-items-center justify-content-center">
             <div class="col-lg-6">
                 <div class="card-ms h-100 reveal d1">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
-                            <path d="M9 12l2 2 4-4" />
-                        </svg>
-                    </div>
-                    <h3>
-                        Trademark
-                    </h3>
-                    <p>
-                        Protects the identifiers that set your brand apart in the marketplace.
-                    </p>
                     <ul class="ticklist mt-3">
                         <li>
-                            Covers brand names, logos, slogans, and product names
+                            Attorney-Guided Filings: Avoid costly errors with tailored classification and expert USPTO guidance.
                         </li>
                         <li>
-                            Secured by filing an application with the USPTO
+                            Proactive Risk Avoidance: We scan federal registries for conflicting marks to protect your investment.
                         </li>
                         <li>
-                            Stays in force as long as it's used and renewed (every 10 years)
+                            End-to-End Tracking: Stay updated with continuous monitoring and complete lifecycle management.
                         </li>
                     </ul>
                     <a href="trademark-registration.php" class="card-link mt-2">
@@ -1410,16 +1494,10 @@ declare(strict_types=1);
                     </a>
                 </div>
             </div>
-            <div class="col-lg-6">
+            <!-- <div class="col-lg-6">
                 <div class="card-ms h-100 reveal d2">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M7 7h4v6a4 4 0 0 1-4 4" />
-                            <path d="M15 7h4v6a4 4 0 0 1-4 4" />
-                        </svg>
-                    </div>
                     <h3>
-                        Copyright
+                        Request a Trademark Review
                     </h3>
                     <p>
                         Protects the original creative works you author and fix in a tangible form.
@@ -1443,242 +1521,241 @@ declare(strict_types=1);
                         </svg>
                     </a>
                 </div>
-            </div>
+            </div> -->
         </div>
     </div>
 </section>
-<?php endif; ?>
 <!-- ================= CAN / CAN'T TRADEMARK ================= -->
 <?php if (false): ?>
-<section class="section">
-    <div class="container">
-        <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" />
-                    <circle cx="12" cy="12" r="5" />
-                    <circle cx="12" cy="12" r="1.4" />
-                </svg>
-                Eligibility
-            </span>
-            <h2 class="section-title">
-                What you can &amp; can't trademark
-            </h2>
-            <p class="section-lede mx-auto">
-                Trademarks protect brand identifiers used in commerce — not ideas, inventions, or creative works.
-            </p>
-        </div>
-        <div class="row g-4 justify-content-center">
-            <div class="col-lg-5">
-                <div class="card-ms h-100 reveal d1">
-                    <span class="badge-accent-soft mb-3">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M20 6L9 17l-5-5" />
-                        </svg>
-                        You can trademark
-                    </span>
-                    <ul class="ticklist mt-2">
-                        <li>
-                            <strong>
-                                Brand names
-                            </strong>
-                            — the name your business or product goes by
-                        </li>
-                        <li>
-                            <strong>
-                                Logos &amp; designs
-                            </strong>
-                            — visual marks that identify your brand
-                        </li>
-                        <li>
-                            <strong>
-                                Slogans
-                            </strong>
-                            — a distinctive tagline tied to your brand
-                        </li>
-                    </ul>
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9" />
+                        <circle cx="12" cy="12" r="5" />
+                        <circle cx="12" cy="12" r="1.4" />
+                    </svg>
+                    Eligibility
+                </span>
+                <h2 class="section-title">
+                    What you can &amp; can't trademark
+                </h2>
+                <p class="section-lede mx-auto">
+                    Trademarks protect brand identifiers used in commerce — not ideas, inventions, or creative works.
+                </p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5">
+                    <div class="card-ms h-100 reveal d1">
+                        <span class="badge-accent-soft mb-3">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 6L9 17l-5-5" />
+                            </svg>
+                            You can trademark
+                        </span>
+                        <ul class="ticklist mt-2">
+                            <li>
+                                <strong>
+                                    Brand names
+                                </strong>
+                                — the name your business or product goes by
+                            </li>
+                            <li>
+                                <strong>
+                                    Logos &amp; designs
+                                </strong>
+                                — visual marks that identify your brand
+                            </li>
+                            <li>
+                                <strong>
+                                    Slogans
+                                </strong>
+                                — a distinctive tagline tied to your brand
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card-ms h-100 reveal d2">
+                        <span class="badge-soft mb-3">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 6L6 18" />
+                                <path d="M6 6l12 12" />
+                            </svg>
+                            You generally can't trademark
+                        </span>
+                        <ul class="ticklist crosslist mt-2">
+                            <li>
+                                Books, songs, films, or other creative works
+                                <span class="text-muted">
+                                    (that's copyright)
+                                </span>
+                            </li>
+                            <li>
+                                Inventions, machines, or technical processes
+                                <span class="text-muted">
+                                    (that's a patent)
+                                </span>
+                            </li>
+                            <li>
+                                Generic or purely descriptive words that don't distinguish a brand
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-            <div class="col-lg-5">
-                <div class="card-ms h-100 reveal d2">
-                    <span class="badge-soft mb-3">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M18 6L6 18" />
-                            <path d="M6 6l12 12" />
-                        </svg>
-                        You generally can't trademark
-                    </span>
-                    <ul class="ticklist crosslist mt-2">
-                        <li>
-                            Books, songs, films, or other creative works
-                            <span class="text-muted">
-                                (that's copyright)
-                            </span>
-                        </li>
-                        <li>
-                            Inventions, machines, or technical processes
-                            <span class="text-muted">
-                                (that's a patent)
-                            </span>
-                        </li>
-                        <li>
-                            Generic or purely descriptive words that don't distinguish a brand
-                        </li>
-                    </ul>
-                </div>
-            </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <!-- ================= WHY REJECTED ================= -->
 <?php if (false): ?>
-<section class="section bg-soft">
-    <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-6 reveal">
-                <div class="hero-photo" style="aspect-ratio:16/12;">
-                    <img src="assets/photo.php?p=writing-notes&w=900" alt="Reviewing a trademark application" loading="lazy">
+    <section class="section bg-soft">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 reveal">
+                    <div class="hero-photo" style="aspect-ratio:16/12;">
+                        <img src="assets/photo.php?p=writing-notes&w=900" alt="Reviewing a trademark application" loading="lazy">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="reveal d1">
+                        <span class="section-eyebrow">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                                <path d="M14 3v5h5" />
+                                <path d="M9 13h6" />
+                                <path d="M9 17h6" />
+                            </svg>
+                            Avoid the pitfalls
+                        </span>
+                        <h2 class="section-title">
+                            Why applications get rejected
+                        </h2>
+                        <p class="section-lede mb-4">
+                            Most refusals come down to a handful of avoidable issues. Knowing them upfront is half the battle — and it's exactly what our search is built to catch.
+                        </p>
+                        <ul class="ticklist crosslist">
+                            <li>
+                                The mark is too similar to one already registered or pending
+                            </li>
+                            <li>
+                                The name is generic or merely describes the product
+                            </li>
+                            <li>
+                                The mark isn't actually used (or intended for use) in commerce
+                            </li>
+                            <li>
+                                The application lists the wrong class or an improper specimen
+                            </li>
+                        </ul>
+                        <a href="comprehensive-search.php" class="btn btn-primary btn-icon mt-2">
+                            Check your mark first
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </div>
-            <div class="col-lg-6">
-                <div class="reveal d1">
+        </div>
+    </section>
+<?php endif; ?>
+<!-- ================= FAQ ================= -->
+<?php if (false): ?>
+    <section class="section bg-soft" id="faq">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5 reveal">
                     <span class="section-eyebrow">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
-                            <path d="M14 3v5h5" />
-                            <path d="M9 13h6" />
-                            <path d="M9 17h6" />
+                            <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
                         </svg>
-                        Avoid the pitfalls
+                        FAQ
                     </span>
                     <h2 class="section-title">
-                        Why applications get rejected
+                        Answers before you ask
                     </h2>
-                    <p class="section-lede mb-4">
-                        Most refusals come down to a handful of avoidable issues. Knowing them upfront is half the battle — and it's exactly what our search is built to catch.
+                    <p class="section-lede">
+                        Still curious? Our specialists are one call away.
                     </p>
-                    <ul class="ticklist crosslist">
-                        <li>
-                            The mark is too similar to one already registered or pending
-                        </li>
-                        <li>
-                            The name is generic or merely describes the product
-                        </li>
-                        <li>
-                            The mark isn't actually used (or intended for use) in commerce
-                        </li>
-                        <li>
-                            The application lists the wrong class or an improper specimen
-                        </li>
-                    </ul>
-                    <a href="comprehensive-search.php" class="btn btn-primary btn-icon mt-2">
-                        Check your mark first
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <a href="contact.php" class="btn btn-outline-navy btn-icon mt-2">
+                        Talk to a specialist
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-<?php endif; ?>
-<!-- ================= FAQ ================= -->
-<?php if (false): ?>
-<section class="section bg-soft" id="faq">
-    <div class="container">
-        <div class="row g-5">
-            <div class="col-lg-5 reveal">
-                <span class="section-eyebrow">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
-                    </svg>
-                    FAQ
-                </span>
-                <h2 class="section-title">
-                    Answers before you ask
-                </h2>
-                <p class="section-lede">
-                    Still curious? Our specialists are one call away.
-                </p>
-                <a href="contact.php" class="btn btn-outline-navy btn-icon mt-2">
-                    Talk to a specialist
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="M13 6l6 6-6 6" />
-                    </svg>
-                </a>
-            </div>
-            <div class="col-lg-7">
-                <div class="accordion accordion-ms reveal d1" id="homeFaq">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#hf0">
-                                How long does trademark registration take?
-                            </button>
-                        </h3>
-                        <div id="hf0" class="accordion-collapse collapse show" data-bs-parent="#homeFaq">
-                            <div class="accordion-body">
-                                On average, USPTO registration takes 8–12 months from filing to approval, depending on examination and whether an office action is issued. We file your application within 48 hours of receiving your information and keep
-                                you updated at every stage.
+                <div class="col-lg-7">
+                    <div class="accordion accordion-ms reveal d1" id="homeFaq">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#hf0">
+                                    How long does trademark registration take?
+                                </button>
+                            </h3>
+                            <div id="hf0" class="accordion-collapse collapse show" data-bs-parent="#homeFaq">
+                                <div class="accordion-body">
+                                    On average, USPTO registration takes 8–12 months from filing to approval, depending on examination and whether an office action is issued. We file your application within 48 hours of receiving your information and keep
+                                    you updated at every stage.
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf1">
-                                Do I need a trademark attorney?
-                            </button>
-                        </h3>
-                        <div id="hf1" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
-                            <div class="accordion-body">
-                                U.S. applicants are not legally required to use an attorney, but the process is detailed and errors can cost you your filing fee. Our registration plan includes review by a licensed trademark attorney to strengthen your
-                                application.
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf1">
+                                    Do I need a trademark attorney?
+                                </button>
+                            </h3>
+                            <div id="hf1" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
+                                <div class="accordion-body">
+                                    U.S. applicants are not legally required to use an attorney, but the process is detailed and errors can cost you your filing fee. Our registration plan includes review by a licensed trademark attorney to strengthen your
+                                    application.
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf2">
-                                What can I trademark?
-                            </button>
-                        </h3>
-                        <div id="hf2" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
-                            <div class="accordion-body">
-                                You can register brand names, logos, slogans, and product names used in commerce. You generally cannot register generic terms, purely descriptive phrases, or marks that are confusingly similar to an existing registration.
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf2">
+                                    What can I trademark?
+                                </button>
+                            </h3>
+                            <div id="hf2" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
+                                <div class="accordion-body">
+                                    You can register brand names, logos, slogans, and product names used in commerce. You generally cannot register generic terms, purely descriptive phrases, or marks that are confusingly similar to an existing registration.
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf3">
-                                What is a "class" of goods or services?
-                            </button>
-                        </h3>
-                        <div id="hf3" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
-                            <div class="accordion-body">
-                                The USPTO groups products and services into 45 classes. Your government filing fee applies per class. During checkout we help you select the right class(es) so your protection matches how you actually use your brand.
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf3">
+                                    What is a "class" of goods or services?
+                                </button>
+                            </h3>
+                            <div id="hf3" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
+                                <div class="accordion-body">
+                                    The USPTO groups products and services into 45 classes. Your government filing fee applies per class. During checkout we help you select the right class(es) so your protection matches how you actually use your brand.
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf4">
-                                What happens if my application is refused?
-                            </button>
-                        </h3>
-                        <div id="hf4" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
-                            <div class="accordion-body">
-                                The USPTO may issue an "office action" requesting clarification or refusing registration. Our attorneys can draft a professional response, available as a flat-fee add-on to any plan.
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hf4">
+                                    What happens if my application is refused?
+                                </button>
+                            </h3>
+                            <div id="hf4" class="accordion-collapse collapse " data-bs-parent="#homeFaq">
+                                <div class="accordion-body">
+                                    The USPTO may issue an "office action" requesting clarification or refusing registration. Our attorneys can draft a professional response, available as a flat-fee add-on to any plan.
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
 <?php render_component('default-cta'); ?>

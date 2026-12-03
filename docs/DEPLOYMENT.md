@@ -34,6 +34,19 @@ Store private key contents only in the repository secret. Do not add credentials
 - `git reset --hard origin/main` replaces tracked server files with the repository version. Do not keep server-only edits to tracked files in `public_html`.
 - The workflow currently deploys the whole repository into `public_html`, including `config/`, `includes/`, `templates/`, and `docs/`.
 
+## SMTP form email
+
+All website enquiry forms submit to `form-submit.php`. The endpoint validates required fields, email and phone values, checks the session token and spam honeypot, then sends a branded notification to the configured inbox and a receipt email to the visitor.
+
+1. Create a mailbox for the website in Hostinger Email.
+2. Copy `.env.example` to `.env` in `public_html` and enter the mailbox address and password. Keep `.env` out of Git; `.gitignore` excludes it and `.htaccess` denies web requests for it.
+3. Set `MAIL_TO_ADDRESS` to the mailbox that should receive enquiries. The default is `legal@usatrademarkexpert.com`.
+4. Submit a test enquiry from the contact page and confirm both the notification and visitor receipt arrive.
+
+The default SMTP settings are `smtp.hostinger.com`, port `465`, SSL. Use port `587` and `SMTP_ENCRYPTION=tls` if Hostinger instructs you to switch to STARTTLS. Use the full mailbox address as `SMTP_USERNAME` and its mailbox password as `SMTP_PASSWORD`. Hostinger lists the mailbox's connection settings under **Emails → Manage → Connect Apps & Devices**.
+
+The current deployment workflow preserves an ignored, server-only `.env` across `git reset --hard` deployments. Never commit real SMTP credentials. If credentials are missing or email sending fails, the form reports an error instead of showing a false success message.
+
 ## Troubleshooting
 
 ### `fatal: not a git repository`

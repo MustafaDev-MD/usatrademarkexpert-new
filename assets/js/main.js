@@ -108,9 +108,7 @@
         });
 
         /* =========================================================
-           Generic single-step form validation
-           Any <form data-validate> gets client-side validation and
-           a mock success message (static — connect your CRM/endpoint).
+           Shared server form submission and validation.
            ========================================================= */
         function validEmail(v) {
             return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
@@ -127,12 +125,13 @@
             return ok;
         }
 
-        $("form[data-validate] .form-control, form[data-validate] .form-select").on("blur change", function() {
+        $("form[data-server-submit] .form-control, form[data-server-submit] .form-select, form[data-server-submit] input[type=checkbox]").on("blur change input", function() {
             if ($(this).hasClass("is-invalid")) validateField($(this));
         });
 
-        $("form[data-validate]").on("submit", function(e) {
+        $("form[data-server-submit]").on("submit", function(e) {
             e.preventDefault();
+            e.stopImmediatePropagation();
             var $form = $(this),
                 ok = true;
             $form.find("[required]").each(function() {
@@ -142,20 +141,52 @@
                 $form.find(".is-invalid").first().focus();
                 return;
             }
-            // Static demo: show success, no server call. Wire your CRM here.
             var $btn = $form.find('[type="submit"]');
             var orig = $btn.html();
-            $btn.prop("disabled", true).html("Submitting…");
-            setTimeout(function() {
-                $form.find(".form-body").slideUp(250);
-                $form.find(".form-success").fadeIn(350).css("display", "block");
-                $btn.prop("disabled", false).html(orig);
-                if ($form.find(".form-success").length) {
-                    $("html, body").animate({
-                        scrollTop: $form.offset().top - 110
-                    }, 400);
+            var $feedback = $form.children(".form-server-feedback");
+            if (!$feedback.length) {
+                $feedback = $('<div class="form-server-feedback" role="alert" aria-live="polite"></div>');
+                $form.prepend($feedback);
+            }
+            $form.find(".is-invalid").removeClass("is-invalid");
+            $btn.prop("disabled", true).html("Sending…");
+            fetch($form.attr("action") || "form-submit.php", {
+                method: "POST",
+                body: new FormData($form[0]),
+                headers: { "Accept": "application/json", "X-Requested-With": "XMLHttpRequest" },
+                credentials: "same-origin"
+            }).then(function(response) {
+                return response.json().then(function(data) {
+                    return { response: response, data: data };
+                });
+            }).then(function(result) {
+                if (!result.response.ok || !result.data.success) {
+                    var errors = result.data.errors || {};
+                    Object.keys(errors).forEach(function(name) {
+                        var $field = $form.find('[name="' + name.replace(/"/g, '\\"') + '"]').first();
+                        if ($field.length) $field.addClass("is-invalid");
+                    });
+                    $feedback.removeClass("alert-success").addClass("alert alert-danger").text(result.data.message || "We could not send your request. Please review the form and try again.");
+                    var $firstInvalid = $form.find(".is-invalid").first();
+                    if ($firstInvalid.length) $firstInvalid.focus();
+                    return;
                 }
-            }, 900);
+                $feedback.removeClass("alert-danger").addClass("alert alert-success").text(result.data.message || "Your request has been sent successfully.");
+                var $success = $form.find(".form-success").first();
+                if ($success.length) {
+                    $success.find("h3").first().text("Request received!");
+                    $success.find("p").first().text(result.data.message || "Your request has been sent successfully.");
+                    $form.find(".form-body, .stepper").slideUp(250);
+                    $success.fadeIn(350).css("display", "block");
+                } else {
+                    $form.find(".form-body, .stepper").slideUp(250);
+                }
+                $("html, body").animate({ scrollTop: $form.offset().top - 110 }, 400);
+            }).catch(function() {
+                $feedback.removeClass("alert-success").addClass("alert alert-danger").text("A connection error prevented your request from being sent. Please try again.");
+            }).finally(function() {
+                $btn.prop("disabled", false).html(orig);
+            });
         });
 
         /* =========================================================
@@ -213,20 +244,6 @@
                 $("#reviewBox").html(rows);
             }
 
-            $ms.on("submit", function(e) {
-                // e.preventDefault();
-                if (!validateStep(current)) return;
-                var $btn = $ms.find(".submit-reg");
-                $btn.prop("disabled", true).html("Submitting…");
-                setTimeout(function() {
-                    $ms.find(".form-body").slideUp(250);
-                    $ms.find(".stepper").slideUp(250);
-                    $ms.find(".form-success").fadeIn(350).css("display", "block");
-                    $("html, body").animate({
-                        scrollTop: $ms.offset().top - 110
-                    }, 400);
-                }, 900);
-            });
         }
 
         /* ---- Phone number light formatting ---- */

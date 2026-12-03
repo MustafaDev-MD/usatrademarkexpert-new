@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 ?>
 
@@ -18,8 +19,8 @@ declare(strict_types=1);
                 </div>
                 <span class="section-eyebrow">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <circle cx="11" cy="11" r="7"/>
-                        <path d="M21 21l-4.3-4.3"/>
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M21 21l-4.3-4.3" />
                     </svg>
                     Trademark Search
                 </span>
@@ -27,20 +28,36 @@ declare(strict_types=1);
                     Free Trademark Search
                 </h1>
                 <p class="lede">
-                    Use this preliminary name search as a starting point, then review possible matches and search limitations before filing.
+                    A preliminary name search can highlight possible conflicts. Results come from a third-party search provider and may be incomplete or out of date. No results does not mean a name is available.
                 </p>
-                <form id="lookupForm" class="mark-search mt-4" novalidate>
+                <form id="lookupForm" class="mark-search mt-4">
                     <span class="ms-ic">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="11" cy="11" r="7"/>
-                            <path d="M21 21l-4.3-4.3"/>
+                            <circle cx="11" cy="11" r="7" />
+                            <path d="M21 21l-4.3-4.3" />
                         </svg>
                     </span>
-                    <input type="text" name="lk_mark" placeholder="Enter a name, slogan, or logo wording…" aria-label="Trademark to search">
-                    <button type="submit" class="btn btn-primary">
+                    <input type="text" name="lk_mark" placeholder="Enter a name, slogan, or logo wording…" aria-label="Trademark to search" required maxlength="200" autocomplete="off">
+                    <button id="searchButton" type="submit" class="btn btn-primary">
                         Search
                     </button>
                 </form>
+                <div id="searchResults" class="mark-search-results" hidden>
+                    <p id="searchStatus" class="mark-search-status" role="status" aria-live="polite"></p>
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle mb-0 mark-search-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Trademark</th>
+                                    <th scope="col">Owner</th>
+                                    <th scope="col">Serial No.</th>
+                                    <th scope="col">Filing Date</th>
+                                </tr>
+                            </thead>
+                            <tbody id="searchResultsBody"></tbody>
+                        </table>
+                    </div>
+                </div>
             </div>
             <div class="col-lg-5">
                 <div class="hero-photo reveal in" style="aspect-ratio:16/13;">
@@ -50,194 +67,320 @@ declare(strict_types=1);
         </div>
     </div>
 </section>
-<!-- ============ Why search ============ -->
+
 <section class="section">
     <div class="container">
         <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                    <path d="M9 12l2 2 4-4"/>
-                </svg>
-                Why it matters
-            </span>
             <h2 class="section-title">
-                        Understand Your Preliminary Search
-                    </h2>
+                Understand Your Preliminary Search
+            </h2>
             <p class="section-lede mx-auto">
-                    Use this name search as a starting point before a broader pre-filing review.
-                </p>
+                Use this name search as a starting point before a broader pre-filing review.
+            </p>
         </div>
         <div class="row g-4">
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d1">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="12" cy="12" r="9"/>
-                            <path d="M12 7v5l3 2"/>
-                        </svg>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                            <path d="M9 12l2 2 4-4" />
+                        </svg> -->
+                        <div class="howto-num">
+                            01
+                        </div>
                     </div>
                     <h3>
-                        Save Time
+                        Enter Your Proposed Name
                     </h3>
                     <p class="mb-0">
-                        By registering your trademark, you can avoid lengthy legal battles and disputes in the future, saving you valuable time.
+                        Search the words you want to use. Try spelling variations and similar wording separately.
                     </p>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d2">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3v18"/>
-                            <path d="M6 21h12"/>
-                            <path d="M3 8l3-4 3 4"/>
-                            <path d="M15 8l3-4 3 4"/>
-                            <path d="M3 8a3 3 0 0 0 6 0"/>
-                            <path d="M15 8a3 3 0 0 0 6 0"/>
-                        </svg>
+                        <div class="howto-num">
+                            02
+                        </div>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M8 4h8v4a4 4 0 0 1-8 0z" />
+                            <path d="M8 6H5a3 3 0 0 0 3 3" />
+                            <path d="M16 6h3a3 3 0 0 1-3 3" />
+                            <path d="M12 12v4" />
+                            <path d="M9 20h6" />
+                            <path d="M10 16h4" />
+                        </svg> -->
                     </div>
                     <h3>
-                        Save Money
+                        Review Possible Matches
                     </h3>
                     <p class="mb-0">
-                        Securing legal protection reduces the risk of costly legal battles, including litigation expenses and potential damages.
+                        Compare the names and owners returned by the search provider. This interface shows up to five results.
                     </p>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d3">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                            <path d="M9 12l2 2 4-4"/>
-                        </svg>
+                        <div class="howto-num">
+                            03
+                        </div>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="9" r="6" />
+                            <path d="M9 14l-2 7 5-3 5 3-2-7" />
+                        </svg> -->
                     </div>
                     <h3>
-                        Protect from Infringements
+                        Plan a Broader Review
                     </h3>
                     <p class="mb-0">
-                        It serves as a strong deterrent against any attempts by individuals or businesses to steal or infringe upon your brand.
+                        A matching name needs further investigation. No matches does not establish availability or guarantee registration.
                     </p>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<!-- ============ Search packages ============ -->
+
 <section class="section bg-soft">
     <div class="container">
-        <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3v18"/>
-                    <path d="M6 21h12"/>
-                    <path d="M3 8l3-4 3 4"/>
-                    <path d="M15 8l3-4 3 4"/>
-                    <path d="M3 8a3 3 0 0 0 6 0"/>
-                    <path d="M15 8a3 3 0 0 0 6 0"/>
-                </svg>
-                Search packages
-            </span>
-            <h2 class="section-title">
-                        Know the Search Limits
-                    </h2>
-            <p class="section-lede mx-auto">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 reveal">
+                <h2 class="section-title">
+                    Know the Search Limits
+                </h2>
+                <p>
                     This preliminary tool requests name matches from a third-party search provider. It is not a comprehensive clearance report and does not establish the right to use or register a mark. Similar sounds, designs, related goods, state records and unregistered uses may require separate research.
                 </p>
-        </div>
-        <div class="row g-4 align-items-stretch">
-            <div class="col-lg-4">
-                <div class="price-card reveal ">
-                    <div class="price-name">
-                        Federal &amp; State Search
-                    </div>
-                    <div class="price-badge">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                            <path d="M9 12l2 2 4-4"/>
+                <p>
+                    <b>BEFORE YOU FILE:</b>
+                    Verify records and current status in the official USPTO search system and seek qualified advice about potential conflicts.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="contact.php" class="btn btn-primary btn-icon ">
+                        Discuss a Comprehensive Search
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14" />
+                            <path d="M13 6l6 6-6 6" />
                         </svg>
-                        USA Trademark Expert Guarantee
-                    </div>
-                    <div class="price-from">
-                        Starting from
-                    </div>
-                    <div class="price-amt">
-                        $149
-                    </div>
-                    <p class="price-desc mt-3 flex-grow-1">
-                        Perform a comprehensive search for your name, slogan, or logo through federal and all 50 states. After completion, you will receive a detailed report showing similar trademarks.
-                    </p>
-                    <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
-                        View More
+                    </a>
+                    <a href="comprehensive-search.php" class="btn btn-outline-navy btn-lg">
+                        Explore Search Coverage
                     </a>
                 </div>
             </div>
-            <div class="col-lg-4">
-                <div class="price-card reveal featured">
-                    <div class="price-name">
-                        Federal, State &amp; Common Law Search
-                    </div>
-                    <div class="price-badge">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                            <path d="M9 12l2 2 4-4"/>
-                        </svg>
-                        USA Trademark Expert Guarantee
-                    </div>
-                    <div class="price-from">
-                        Starting from
-                    </div>
-                    <div class="price-amt">
-                        $299
-                    </div>
-                    <p class="price-desc mt-3 flex-grow-1">
-                        Our comprehensive search explores Federal, State, and Common Law sources to locate potential existing usage of your mark.
-                    </p>
-                    <a href="comprehensive-search.php" class="btn btn-primary w-100">
-                        View More
-                    </a>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="price-card reveal ">
-                    <div class="price-name">
-                        Global Search
-                    </div>
-                    <div class="price-badge">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                            <path d="M9 12l2 2 4-4"/>
-                        </svg>
-                        USA Trademark Expert Guarantee
-                    </div>
-                    <div class="price-from">
-                        Starting from
-                    </div>
-                    <div class="price-amt">
-                        $499
-                    </div>
-                    <p class="price-desc mt-3 flex-grow-1">
-                        The search includes Federal, State, and Common Law databases, as well as international databases covering Canada, the United Kingdom, the European Union, and WIPO.
-                    </p>
-                    <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
-                        View More
-                    </a>
+            <div class="col-lg-6">
+                <div class="hero-photo mb-4 reveal" style="aspect-ratio:16/10;">
+                    <img src="assets/img/services/extension.webp" alt="USA Trademark Expert about section" loading="lazy">
                 </div>
             </div>
         </div>
     </div>
 </section>
-<!-- ============ Request a free search ============ -->
+
+<!-- ============ Why search ============ -->
 <?php if (false): ?>
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                        <path d="M9 12l2 2 4-4" />
+                    </svg>
+                    Why it matters
+                </span>
+                <h2 class="section-title">
+                    Understand Your Preliminary Search
+                </h2>
+                <p class="section-lede mx-auto">
+                    Use this name search as a starting point before a broader pre-filing review.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card-ms reveal d1">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 7v5l3 2" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Save Time
+                        </h3>
+                        <p class="mb-0">
+                            By registering your trademark, you can avoid lengthy legal battles and disputes in the future, saving you valuable time.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-ms reveal d2">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3v18" />
+                                <path d="M6 21h12" />
+                                <path d="M3 8l3-4 3 4" />
+                                <path d="M15 8l3-4 3 4" />
+                                <path d="M3 8a3 3 0 0 0 6 0" />
+                                <path d="M15 8a3 3 0 0 0 6 0" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Save Money
+                        </h3>
+                        <p class="mb-0">
+                            Securing legal protection reduces the risk of costly legal battles, including litigation expenses and potential damages.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-ms reveal d3">
+                        <div class="card-ic">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3>
+                            Protect from Infringements
+                        </h3>
+                        <p class="mb-0">
+                            It serves as a strong deterrent against any attempts by individuals or businesses to steal or infringe upon your brand.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
+<!-- ============ Search packages ============ -->
+
+<?php if (false): ?>
+    <section class="section bg-soft">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3v18" />
+                        <path d="M6 21h12" />
+                        <path d="M3 8l3-4 3 4" />
+                        <path d="M15 8l3-4 3 4" />
+                        <path d="M3 8a3 3 0 0 0 6 0" />
+                        <path d="M15 8a3 3 0 0 0 6 0" />
+                    </svg>
+                    Search packages
+                </span>
+                <h2 class="section-title">
+                    Know the Search Limits
+                </h2>
+                <p class="section-lede mx-auto">
+                    This preliminary tool requests name matches from a third-party search provider. It is not a comprehensive clearance report and does not establish the right to use or register a mark. Similar sounds, designs, related goods, state records and unregistered uses may require separate research.
+                </p>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-4">
+                    <div class="price-card reveal ">
+                        <div class="price-name">
+                            Federal &amp; State Search
+                        </div>
+                        <div class="price-badge">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                            USA Trademark Expert Guarantee
+                        </div>
+                        <div class="price-from">
+                            Starting from
+                        </div>
+                        <div class="price-amt">
+                            $149
+                        </div>
+                        <p class="price-desc mt-3 flex-grow-1">
+                            Perform a comprehensive search for your name, slogan, or logo through federal and all 50 states. After completion, you will receive a detailed report showing similar trademarks.
+                        </p>
+                        <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
+                            View More
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="price-card reveal featured">
+                        <div class="price-name">
+                            Federal, State &amp; Common Law Search
+                        </div>
+                        <div class="price-badge">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                            USA Trademark Expert Guarantee
+                        </div>
+                        <div class="price-from">
+                            Starting from
+                        </div>
+                        <div class="price-amt">
+                            $299
+                        </div>
+                        <p class="price-desc mt-3 flex-grow-1">
+                            Our comprehensive search explores Federal, State, and Common Law sources to locate potential existing usage of your mark.
+                        </p>
+                        <a href="comprehensive-search.php" class="btn btn-primary w-100">
+                            View More
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="price-card reveal ">
+                        <div class="price-name">
+                            Global Search
+                        </div>
+                        <div class="price-badge">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                                <path d="M9 12l2 2 4-4" />
+                            </svg>
+                            USA Trademark Expert Guarantee
+                        </div>
+                        <div class="price-from">
+                            Starting from
+                        </div>
+                        <div class="price-amt">
+                            $499
+                        </div>
+                        <p class="price-desc mt-3 flex-grow-1">
+                            The search includes Federal, State, and Common Law databases, as well as international databases covering Canada, the United Kingdom, the European Union, and WIPO.
+                        </p>
+                        <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
+                            View More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
+<!-- ============ Packages ============ -->
+
+<?php render_component('packages', ['apply_link' => '#request']); ?>
+
+
+<!-- ============ Request a free search ============ -->
+
 <section class="section" id="request">
     <div class="container">
         <div class="row g-5 align-items-center">
             <div class="col-lg-5 reveal">
                 <span class="section-eyebrow">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect x="3" y="5" width="18" height="14" rx="2"/>
-                        <path d="M3 7l9 6 9-6"/>
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" />
                     </svg>
                     Get started
                 </span>
@@ -260,7 +403,8 @@ declare(strict_types=1);
                 </ul>
             </div>
             <div class="col-lg-7">
-                <form class="form-shell" data-validate novalidate>
+                <form class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                    <?php render_form_security_fields('trademark-search'); ?>
                     <div class="form-body">
                         <div class="row g-3">
                             <div class="col-md-6">
@@ -315,7 +459,7 @@ declare(strict_types=1);
                                 <label class="form-label">
                                     How can we help?
                                 </label>
-<textarea class="form-control" name="message" id="searchNotes" placeholder="Tell us a bit about your brand or situation…"></textarea>
+                                <textarea class="form-control" name="message" id="searchNotes" placeholder="Tell us a bit about your brand or situation…"></textarea>
                             </div>
                             <div class="col-12">
                                 <div class="form-check">
@@ -340,8 +484,8 @@ declare(strict_types=1);
                                 <button type="submit" class="btn btn-primary btn-lg w-100 btn-icon">
                                     Run My Free Search
                                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M5 12h14"/>
-                                        <path d="M13 6l6 6-6 6"/>
+                                        <path d="M5 12h14" />
+                                        <path d="M13 6l6 6-6 6" />
                                     </svg>
                                 </button>
                                 <p class="form-note text-center mt-2">
@@ -353,7 +497,7 @@ declare(strict_types=1);
                     <div class="form-success">
                         <div class="fs-ic">
                             <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20 6L9 17l-5-5"/>
+                                <path d="M20 6L9 17l-5-5" />
                             </svg>
                         </div>
                         <h3>
@@ -371,144 +515,146 @@ declare(strict_types=1);
         </div>
     </div>
 </section>
-<?php endif; ?>
 <!-- ============ Testimonials ============ -->
+
 <?php if (false): ?>
-<section class="section bg-soft">
-    <div class="container">
-        <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M7 7h4v6a4 4 0 0 1-4 4"/>
-                    <path d="M15 7h4v6a4 4 0 0 1-4 4"/>
-                </svg>
-                Client testimonials
-            </span>
-            <h2 class="section-title">
-                What our clients say
-            </h2>
+    <section class="section bg-soft">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 7h4v6a4 4 0 0 1-4 4" />
+                        <path d="M15 7h4v6a4 4 0 0 1-4 4" />
+                    </svg>
+                    Client testimonials
+                </span>
+                <h2 class="section-title">
+                    What our clients say
+                </h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="tst-card reveal d1">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “Incredible team! USA Trademark Expert&rsquo; expert guidance made the trademark registration process a breeze. If you&rsquo;re looking for trademark registration expertise, look no further!”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                JS
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Jenny Smith
+                                </div>
+                                <div class="tst-role">
+                                    CEO of Diversion
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="tst-card reveal d2">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “We were worried about trademark infringements, and that&rsquo;s when we stumbled upon USA Trademark Expert. Their thorough examination helped us find potential conflicts. I couldn&rsquo;t be happier!”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                SB
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Simon Blake
+                                </div>
+                                <div class="tst-role">
+                                    Manager at Pixel City
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="tst-card reveal d3">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “USA Trademark Expert provided an exceptional experience, demonstrating professionalism and expertise throughout the consultation and registration process. Highly recommended!”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                EL
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Eleanor Louis
+                                </div>
+                                <div class="tst-role">
+                                    Team Lead at Infinite Tech
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="tst-card reveal d1">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “USA Trademark Expert has done an exceptional job! Their team expertly navigated complex regulations, addressing concerns through clear communication and proactive measures for a successful resolution.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                PR
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Peter Richard
+                                </div>
+                                <div class="tst-role">
+                                    Owner of Southern Sea
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="tst-card reveal d2">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p>
+                            “I had a great experience with USA Trademark Expert. Their timely alerts and comprehensive reports provided valuable insights, allowing proactive protection against potential threats.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                MG
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Melissa Gabrielle
+                                </div>
+                                <div class="tst-role">
+                                    CEO of Hive Studio
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d1">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “Incredible team! USA Trademark Expert&rsquo; expert guidance made the trademark registration process a breeze. If you&rsquo;re looking for trademark registration expertise, look no further!”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            JS
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Jenny Smith
-                            </div>
-                            <div class="tst-role">
-                                CEO of Diversion
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d2">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “We were worried about trademark infringements, and that&rsquo;s when we stumbled upon USA Trademark Expert. Their thorough examination helped us find potential conflicts. I couldn&rsquo;t be happier!”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            SB
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Simon Blake
-                            </div>
-                            <div class="tst-role">
-                                Manager at Pixel City
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d3">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “USA Trademark Expert provided an exceptional experience, demonstrating professionalism and expertise throughout the consultation and registration process. Highly recommended!”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            EL
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Eleanor Louis
-                            </div>
-                            <div class="tst-role">
-                                Team Lead at Infinite Tech
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d1">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “USA Trademark Expert has done an exceptional job! Their team expertly navigated complex regulations, addressing concerns through clear communication and proactive measures for a successful resolution.”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            PR
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Peter Richard
-                            </div>
-                            <div class="tst-role">
-                                Owner of Southern Sea
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d2">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                        “I had a great experience with USA Trademark Expert. Their timely alerts and comprehensive reports provided valuable insights, allowing proactive protection against potential threats.”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            MG
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Melissa Gabrielle
-                            </div>
-                            <div class="tst-role">
-                                CEO of Hive Studio
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
+
 <!-- ============ FAQ ============ -->
+
 <section class="section">
     <div class="container">
         <div class="row justify-content-center">
@@ -516,7 +662,7 @@ declare(strict_types=1);
                 <div class="text-center mb-5 reveal">
                     <span class="section-eyebrow">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z"/>
+                            <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
                         </svg>
                         FAQ
                     </span>
@@ -524,104 +670,37 @@ declare(strict_types=1);
                         Frequently asked questions
                     </h2>
                 </div>
-                <div class="accordion accordion-ms reveal" id="searchFaq">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#sf0">
-                                    Is this search free?
-                                </button>
-                        </h3>
-                        <div id="sf0" class="accordion-collapse collapse show" data-bs-parent="#searchFaq">
-                            <div class="accordion-body">
-                                    <p>This preliminary online name search is free. Any paid research or filing support is a separate service.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf1">
-                                    Where do the results come from?
-                                </button>
-                        </h3>
-                        <div id="sf1" class="accordion-collapse collapse " data-bs-parent="#searchFaq">
-                            <div class="accordion-body">
-                                    <p>Results are supplied by the third-party provider Innova Labs. This interface displays up to five matches; verify the full record and current status through the official USPTO trademark search system.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf2">
-                                    Does no results mean my name is available?
-                                </button>
-                        </h3>
-                        <div id="sf2" class="accordion-collapse collapse " data-bs-parent="#searchFaq">
-                            <div class="accordion-body">
-                                    <p>No. A query may miss similar wording, spelling variations, design marks or records outside the provider coverage. Unregistered rights may also matter.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf3">
-                                    What should I do with a similar match?
-                                </button>
-                        </h3>
-                        <div id="sf3" class="accordion-collapse collapse " data-bs-parent="#searchFaq">
-                            <div class="accordion-body">
-                                    <p>Review the complete record, goods and services, status and relevant dates. A qualified trademark professional can assess potential conflicts.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf4">
-                                    What if the search provider is unavailable?
-                                </button>
-                        </h3>
-                        <div id="sf4" class="accordion-collapse collapse " data-bs-parent="#searchFaq">
-                            <div class="accordion-body">
-                                    <p>Try again later or use the official USPTO trademark search system. A provider error is not a no-results finding.</p>
-                                </div>
-                        </div>
-                    </div>
-                </div>
+                <?php
+                render_page_faq('trademark-search');
+                ?>
             </div>
         </div>
     </div>
 </section>
+
 <!-- ============ Closing CTA ============ -->
+
 <?php if (false): ?>
-<section class="section pt-0">
-    <div class="container">
-        <div class="cta-band reveal">
-            <h2>
-                Ready to protect your brand?
-            </h2>
-            <p class="mb-4">
-                Register your trademark with USA Trademark Expert starting at $35 only.
-            </p>
-            <a href="trademark-registration.php" class="btn btn-accent btn-lg btn-icon">
-                Get Started Now
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14"/>
-                    <path d="M13 6l6 6-6 6"/>
-                </svg>
-            </a>
+    <section class="section pt-0">
+        <div class="container">
+            <div class="cta-band reveal">
+                <h2>
+                    Ready to protect your brand?
+                </h2>
+                <p class="mb-4">
+                    Register your trademark with USA Trademark Expert starting at $35 only.
+                </p>
+                <a href="trademark-registration.php" class="btn btn-accent btn-lg btn-icon">
+                    Get Started Now
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="M13 6l6 6-6 6" />
+                    </svg>
+                </a>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 <?php endif; ?>
-<script>
-/* The hero lookup fields feed the free-search request form below. */
-(function () {
-  var lookup = document.getElementById('lookupForm');
-  if (!lookup) return;
-  lookup.addEventListener('submit', function (e) {
-    e.preventDefault();
-    document.getElementById('markField').value = lookup.lk_mark.value.trim();
-    document.getElementById('request').scrollIntoView({ behavior: 'smooth' });
-  });
-})();
-</script>
-<?php /* Source service pages do not include this extra CTA. */ if (false): render_component('default-cta'); endif; ?>
+
+<?php /* Source service pages do not include this extra CTA. */ if (false): render_component('default-cta');
+endif; ?>

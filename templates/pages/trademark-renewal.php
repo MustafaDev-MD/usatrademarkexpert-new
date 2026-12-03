@@ -1,8 +1,9 @@
 <?php
+
 declare(strict_types=1);
 ?>
 
-<section class="page-hero">
+<section class="page-hero tm-registration">
     <div class="container">
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
@@ -18,587 +19,846 @@ declare(strict_types=1);
                 </div>
                 <span class="section-eyebrow">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
-                        <path d="M21 3v5h-5"/>
-                        <path d="M21 12a9 9 0 0 1-15 6.7L3 16"/>
-                        <path d="M3 21v-5h5"/>
+                        <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                        <path d="M9 12l2 2 4-4" />
                     </svg>
                     Trademark Renewal
                 </span>
                 <h1>
-                    Federal Trademark Renewal Services
+                    Federal Trademark<br>Renewal Services
                 </h1>
                 <p class="lede">
-                    Maintain registered rights and protect your brand with Section 8 and Section 9 filing support.
+                    Maintain registered rights and protect your brand with seamless Section 8 and Section 9 filings.
                 </p>
+                <ul class="ticklist mt-3">
+                    <li>
+                        USPTO Maintenance: Expert Section 8 and Section 9 filings.
+                    </li>
+                    <li>
+                        Specimen Audits: Ensure proof of use meets USPTO standards.
+                    </li>
+                    <li>
+                        Deadline Safeguards: Avoid late fees or mark cancellation.
+                    </li>
+                </ul>
                 <div class="hero-cta-row mt-4">
-                    <a href="#request" class="btn btn-primary btn-lg btn-icon">
-                        Renew my Trademark
+                    <a href="contact.php" class="btn btn-primary btn-lg btn-icon">
+                        Renew Your Trademark
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M5 12h14"/>
-                            <path d="M13 6l6 6-6 6"/>
+                            <path d="M5 12h14" />
+                            <path d="M13 6l6 6-6 6" />
                         </svg>
-                    </a>
-                    <a href="contact.php" class="btn btn-outline-navy btn-lg">
-                        Consult a Trademark Expert
                     </a>
                 </div>
             </div>
             <div class="col-lg-5">
-                <div class="card-ms reveal in">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p class="mb-2" style="color:var(--ms-ink);font-weight:500;">
-                        “They caught a Section 8 deadline I had completely forgotten. Our registration is still in force because of it.”
-                    </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            DR
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                                Daniel Ruiz
-                            </div>
-                            <div class="tst-role">
-                                Founder, Kindred Goods
-                            </div>
-                        </div>
-                    </div>
+                <div class="hero-photo reveal in" style="aspect-ratio:16/13;">
+                    <img src="assets/img/services/service-banner.webp" alt="A specialist preparing a trademark application with a client" loading="eager">
                 </div>
             </div>
         </div>
     </div>
 </section>
-<!-- ============ Stats ============ -->
-<?php if (false): ?>
-<section class="section pt-0">
-    <div class="container">
-        <div class="stat-band reveal">
-            <div class="row g-4">
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            5–6 yr
-                        </div>
-                        <div class="stat-lbl">
-                            First Maintenance Window
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            10 yr
-                        </div>
-                        <div class="stat-lbl">
-                            Renewal Cycle
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            0
-                        </div>
-                        <div class="stat-lbl">
-                            Deadlines Missed
-                        </div>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="stat">
-                        <div class="stat-num">
-                            100%
-                        </div>
-                        <div class="stat-lbl">
-                            Filings Attorney-Checked
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<?php endif; ?>
-<!-- ============ Renewal process ============ -->
+
+<!-- ============ Multi-step application ============ -->
+
+<a id="apply">
+</a>
 <section class="section">
     <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-6">
-                <div class="reveal">
-                    <span class="section-eyebrow">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3v18"/>
-                            <path d="M6 21h12"/>
-                            <path d="M3 8l3-4 3 4"/>
-                            <path d="M15 8l3-4 3 4"/>
-                            <path d="M3 8a3 3 0 0 0 6 0"/>
-                            <path d="M15 8a3 3 0 0 0 6 0"/>
-                        </svg>
-                        The process
-                    </span>
-                    <h2 class="section-title">
-                        Why Is Timely Renewal Critical?
-                    </h2>
-                    <p class="section-lede mb-1">
-                    Federal trademark rights last indefinitely, but only if required maintenance filings are submitted on schedule.
-                </p>
-                </div>
-                <div class="howto reveal d1">
-                    <div class="howto-step">
-                        <div class="howto-num">
-                            01
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <form id="regForm" class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                    <?php render_form_security_fields('trademark-renewal'); ?>
+                    <div class="stepper">
+                        <div class="sp active">
+                            <div class="bar">
+                            </div>
+                            <span class="lbl">
+                                Your mark
+                            </span>
                         </div>
-                        <div class="howto-body">
-                            <h4>
-                                Prevent Cancellation
-                            </h4>
-                            <p>
-                                Missing USPTO filing windows causes automatic expiration. Timely renewal ensures protection never lapses.
-                            </p>
+                        <div class="sp">
+                            <div class="bar">
+                            </div>
+                            <span class="lbl">
+                                Details
+                            </span>
                         </div>
-                    </div>
-                    <div class="howto-step">
-                        <div class="howto-num">
-                            02
+                        <div class="sp">
+                            <div class="bar">
+                            </div>
+                            <span class="lbl">
+                                Contact
+                            </span>
                         </div>
-                        <div class="howto-body">
-                            <h4>
-                                Preserve Priority Ownership
-                            </h4>
-                            <p>
-                                Continuous renewals protect your original filing date, keeping competitors from taking your brand name or logo.
-                            </p>
+                        <div class="sp">
+                            <div class="bar">
+                            </div>
+                            <span class="lbl">
+                                Review
+                            </span>
                         </div>
                     </div>
-                    <div class="howto-step">
-                        <div class="howto-num">
-                            03
+                    <div class="form-body">
+                        <!-- Step 1 -->
+                        <div class="fstep show">
+                            <h3 class="mb-3">
+                                What are you protecting?
+                            </h3>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Trademark name
+                                    <span class="text-danger">
+                                        *
+                                    </span>
+                                </label>
+                                <input type="text" class="form-control" name="mark_name" data-review="Trademark" required placeholder="e.g. Bloom &amp; Co">
+                                <div class="invalid-feedback">
+                                    Please enter the name or wording you want to protect.
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    What type of mark is it?
+                                    <span class="text-danger">
+                                        *
+                                    </span>
+                                </label>
+                                <select class="form-select" name="mark_type" data-review="Mark type" required>
+                                    <option value="">
+                                        Choose one…
+                                    </option>
+                                    <option value="Word mark (name, slogan)">
+                                        Word mark (name, slogan)
+                                    </option>
+                                    <option value="Logo / design">
+                                        Logo / design
+                                    </option>
+                                    <option value="Name + logo combined">
+                                        Name + logo combined
+                                    </option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Select the type of mark.
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <label class="form-label">
+                                    Is the mark already in use?
+                                    <span class="text-danger">
+                                        *
+                                    </span>
+                                </label>
+                                <select class="form-select" name="in_use" data-review="In use" required>
+                                    <!--<input type="hidden" name="leadsource" value="lp">-->
+                                    <option value="">
+                                        Choose one…
+                                    </option>
+                                    <option value="Yes — I'm using it in commerce now">
+                                        Yes — I'm using it in commerce now
+                                    </option>
+                                    <option value="Not yet — I intend to use it soon">
+                                        Not yet — I intend to use it soon
+                                    </option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Let us know its current status.
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-end mt-4">
+                                <button type="button" class="btn btn-primary btn-icon next-step">
+                                    Continue
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M5 12h14" />
+                                        <path d="M13 6l6 6-6 6" />
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
-                        <div class="howto-body">
-                            <h4>
-                                Avoid Surcharges &amp; Re-Filing
-                            </h4>
-                            <p>
-                                Filing within the primary window saves your business from expensive late fees, penalties, or re-applying from scratch.
-                            </p>
+                        <!-- Step 2 -->
+                        <div class="fstep">
+                            <h3 class="mb-3">
+                                Tell us about your goods &amp; services
+                            </h3>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Industry / category
+                                    <span class="text-danger">
+                                        *
+                                    </span>
+                                </label>
+                                <select class="form-select" name="industry" data-review="Industry" required>
+                                    <option value="">
+                                        Choose one…
+                                    </option>
+                                    <option value="Apparel and accessories">
+                                        Apparel &amp; accessories
+                                    </option>
+                                    <option value="Food and beverage">
+                                        Food &amp; beverage
+                                    </option>
+                                    <option value="Technology and software">
+                                        Technology &amp; software
+                                    </option>
+                                    <option value="Health and beauty">
+                                        Health &amp; beauty
+                                    </option>
+                                    <option value="Professional services">
+                                        Professional services
+                                    </option>
+                                    <option value="Retail and e-commerce">
+                                        Retail &amp; e-commerce
+                                    </option>
+                                    <option value="Other">
+                                        Other
+                                    </option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Select the industry that best fits.
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    Describe the products or services you offer
+                                    <span class="text-danger">
+                                        *
+                                    </span>
+                                </label>
+                                <textarea class="form-control" name="goods" data-review="Goods/services" required placeholder="e.g. Handmade candles and home fragrance products sold online"></textarea>
+                                <div class="invalid-feedback">
+                                    A short description helps us classify your mark.
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <label class="form-label">
+                                    How many classes do you expect?
+                                </label>
+                                <select class="form-select" name="classes" data-review="Classes">
+                                    <option value="1 class">
+                                        1 class
+                                    </option>
+                                    <option value="2 classes">
+                                        2 classes
+                                    </option>
+                                    <option value="3+ classes">
+                                        3+ classes
+                                    </option>
+                                    <option value="Not sure — help me decide">
+                                        Not sure — help me decide
+                                    </option>
+                                </select>
+                                <p class="form-note mt-2">
+                                    Each class carries a separate $350 USPTO fee. We'll confirm the right classes before filing.
+                                </p>
+                            </div>
+                            <div class="d-flex justify-content-between mt-4">
+                                <button type="button" class="btn btn-outline-navy prev-step">
+                                    Back
+                                </button>
+                                <button type="button" class="btn btn-primary btn-icon next-step">
+                                    Continue
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M5 12h14" />
+                                        <path d="M13 6l6 6-6 6" />
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
+                        <!-- Step 3 -->
+                        <div class="fstep">
+                            <h3 class="mb-3">
+                                Where should we send your results?
+                            </h3>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">
+                                        Full name
+                                        <span class="text-danger">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input type="text" class="form-control" name="customer_full_name" data-review="Name" required placeholder="Jane Founder">
+                                    <div class="invalid-feedback">
+                                        Please enter your name.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">
+                                        Email
+                                        <span class="text-danger">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input type="email" class="form-control" name="customer_email" data-review="Email" required placeholder="you@company.com">
+                                    <div class="invalid-feedback">
+                                        Enter a valid email address.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">
+                                        Phone
+                                        <span class="text-danger">
+                                            *
+                                        </span>
+                                    </label>
+                                    <input type="tel" class="form-control" name="customer_phone" data-review="Phone" required placeholder="(555) 123-4567">
+                                    <div class="invalid-feedback">
+                                        Enter a valid phone number.
+                                    </div>
+                                    <input type="hidden" name="data_package_title" value="Basic Package">
+                                    <input type="hidden" name="data_package_price" value="35">
+                                    <input type="hidden" name="full_url" id="" value="https://www.usatrademarkexpert.com/trademark-registration.php">
+                                    <input type="hidden" name="msclkid" value="">
+                                    <input type="hidden" name="gclid" value="">
+                                    <input type="hidden" name="fbclid" value="">
+                                    <input type="hidden" name="__keyword" value="">
+                                    <input type="hidden" name="__device" value="">
+                                    <input type="hidden" name="__utm_source" value="">
+                                    <input type="hidden" name="__utm_campaign" value="">
+                                    <input type="hidden" name="__utm_content" value="">
+                                    <input type="hidden" name="__utm_term" value="">
+                                    <input type="hidden" name="__matchtype" value="">
+                                    <input type="hidden" name="__adgroupid" value="">
+                                    <input type="hidden" name="__gad_source" value="">
+                                </div>
+                                <!--<div class="col-md-6">-->
+                                <!--  <label class="form-label">Package</label>-->
+                                <!--  <select class="form-select" name="plan" data-review="Package">-->
+                                <!--    <optio value="Basic — $35">Basic — $35</option>-->
+                                <!--    <option value="Standard — $135" selected>Standard — $135</option>-->
+                                <!--    <option value="Professional — $235">Professional — $235</option>-->
+                                <!--  </select>-->
+                                <!--</div>-->
+                            </div>
+                            <div class="form-check mt-3">
+                                <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                                <label class="form-check-label form-note" for="consent">
+                                    I agree to be contacted about my trademark and accept the
+                                    <a href="terms.php">
+                                        Terms
+                                    </a>
+                                    &amp;
+                                    <a href="privacy-policy.php">
+                                        Privacy Policy
+                                    </a>
+                                    .
+                                </label>
+                                <div class="invalid-feedback">
+                                    Please accept to continue.
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-4">
+                                <button type="button" class="btn btn-outline-navy prev-step">
+                                    Back
+                                </button>
+                                <button type="submit" class="btn btn-primary btn-icon ">
+                                    Submit
+                                </button>
+                                <!--next-step-->
+                            </div>
+                        </div>
+                        <!-- Step 4 -->
+                        <!--<div class="fstep">-->
+                        <!--  <h3 class="mb-3">Review &amp; submit</h3>-->
+                        <!--  <p class="form-note">Please confirm your details. Nothing is filed until you approve and pay the government fee.</p>-->
+                        <!--  <div id="reviewBox" class="mb-3"></div>-->
+                        <!--  <div class="guarantee">-->
+                        <!--    <span class="g-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>-->
+                        <!--    <div><h4 class="mb-1" style="font-size:1rem;">Your information is secure</h4><p class="mb-0 form-note">Submitted over an encrypted connection. We never sell your data.</p></div>-->
+                        <!--  </div>-->
+                        <!--  <div class="d-flex justify-content-between mt-4">-->
+                        <!--    <button type="button" class="btn btn-outline-navy prev-step">Back</button>-->
+                        <!--    <button type="submit" class="btn btn-accent btn-icon submit-reg">Submit Application <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></button>-->
+                        <!--  </div>-->
+                        <!--</div>-->
                     </div>
-                    <div class="howto-step">
-                        <div class="howto-num">
-                            04
-                        </div>
-                        <div class="howto-body">
-                            <h4>
-                                We File &amp; Confirm
-                            </h4>
-                            <p>
-                                An attorney reviews the filing, we submit it to the USPTO, and we send you written confirmation.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <a href="#request" class="btn btn-primary btn-lg btn-icon reveal d2">
-                    Start My Renewal Tracking
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14"/>
-                        <path d="M13 6l6 6-6 6"/>
-                    </svg>
-                </a>
+                    <!-- Success -->
+                    <!--<div class="form-success">-->
+                    <!--  <div class="fs-ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>-->
+                    <!--  <h3>Application received!</h3>-->
+                    <!--  <p class="mb-1">Thanks — a USA Trademark Expert specialist will email you within one business day to confirm your details and next steps.</p>-->
+                    <!--  <p class="form-note">Check your inbox for a confirmation from support@usatrademarkexpert.com.</p>-->
+                    <!--  <a href="index.php" class="btn btn-primary mt-2">Back to Home</a>-->
+                    <!--</div>-->
+                </form>
             </div>
-            <div class="col-lg-6">
-                <div class="reveal d1" style="max-width:460px;margin:0 auto;">
-                    <div class="hero-photo" style="aspect-ratio:16/13;">
-                        <img src="assets/photo.php?p=signing-documents&w=900" alt="A specialist preparing a trademark maintenance filing" loading="lazy">
+            <div class="col-lg-5">
+                <div class="reveal in ps-lg-3">
+                    <h3 class="mb-3">
+                        What's included
+                    </h3>
+                    <ul class="ticklist mb-4">
+                        <li>
+                            Comprehensive clearance search of federal &amp; state databases
+                        </li>
+                        <li>
+                            Correct class selection so your protection matches your business
+                        </li>
+                        <li>
+                            Attorney review to catch the errors that get filings refused
+                        </li>
+                        <li>
+                            USPTO filing within 48 hours of approval
+                        </li>
+                        <li>
+                            A tracking dashboard and status alerts by email
+                        </li>
+                    </ul>
+                    <div class="card-ms">
+                        <div class="tst-stars">
+                            ★★★★★
+                        </div>
+                        <p class="mb-2" style="color:var(--ms-ink);font-weight:500;">
+                            “The clearest trademark process I've used. I answered a few questions and it was filed two days later.”
+                        </p>
+                        <div class="tst-who">
+                            <span class="tst-avatar">
+                                MC
+                            </span>
+                            <div>
+                                <div class="tst-name">
+                                    Marcus Cole
+                                </div>
+                                <div class="tst-role">
+                                    Founder, Northpeak
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-4 rounded-4 bg-soft">
+                        <div class="d-flex align-items-center gap-2 mb-2">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+                                <rect x="2.5" y="13" width="4" height="6" rx="1.5" />
+                                <rect x="17.5" y="13" width="4" height="6" rx="1.5" />
+                                <path d="M20 19a4 4 0 0 1-4 3h-2" />
+                            </svg>
+                            <strong>
+                                Prefer to talk it through?
+                            </strong>
+                        </div>
+                        <p class="form-note mb-3">
+                            Speak with a trademark specialist before you file — free of charge.
+                        </p>
+                        <a href="contact.php" class="btn btn-outline-navy btn-sm">
+                            Book a free consultation
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<!-- ============ What's covered ============ -->
-<section class="section bg-soft">
+
+<!-- ============ Stats ============ -->
+
+<?php if (false): ?>
+    <section class="section pt-0">
+        <div class="container">
+            <div class="stat-band reveal">
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                1500+
+                            </div>
+                            <div class="stat-lbl">
+                                Successful Trademarks Filed
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                1000+
+                            </div>
+                            <div class="stat-lbl">
+                                Ongoing Filing Process
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                500+
+                            </div>
+                            <div class="stat-lbl">
+                                4.5/5 Star Ratings
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="stat">
+                            <div class="stat-num">
+                                10+
+                            </div>
+                            <div class="stat-lbl">
+                                Years of Experience
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
+<!-- ============ Registration process ============ -->
+
+<?php if (false): ?>
+    <section class="section">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-">
+                    <div class="reveal">
+                        <span class="section-eyebrow">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3v18" />
+                                <path d="M6 21h12" />
+                                <path d="M3 8l3-4 3 4" />
+                                <path d="M15 8l3-4 3 4" />
+                                <path d="M3 8a3 3 0 0 0 6 0" />
+                                <path d="M15 8a3 3 0 0 0 6 0" />
+                            </svg>
+                            How it works
+                        </span>
+                        <h2 class="section-title">
+                            Why Register Your Trademark?
+                        </h2>
+                        <p class="section-lede mb-1">
+                            Securing your brand prevents costly disputes, blocks competitors, and establishes full legal ownership.
+                        </p>
+                    </div>
+                    <div class="howto reveal d1">
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                01
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Nationwide Exclusivity
+                                </h4>
+                                <p>
+                                    Federal registration gives you exclusive rights to use your mark across the entire country, not just locally.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                02
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Enhanced Legal Power
+                                </h4>
+                                <p>
+                                    A registered mark proves ownership in federal court and provides stronger protection against infringement.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                03
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Official Brand Authority
+                                </h4>
+                                <p>
+                                    Unlocks the official ® symbol, signaling to customers and competitors that your business is fully protected.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#apply" class="btn btn-primary btn-lg btn-icon reveal d2">
+                        Start My Trademark Registration
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14" />
+                            <path d="M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                </div>
+                <!-- <div class="col-lg-6">
+                <div class="reveal d1" style="max-width:460px;margin:0 auto;">
+                    <div class="hero-photo">
+                        <img src="assets/photo.php?p=signing-documents&w=900" alt="A specialist preparing a trademark application with a client" loading="lazy">
+                    </div>
+                </div>
+            </div> -->
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
+<section class="section">
     <div class="container">
         <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/>
-                </svg>
-                What you get
-            </span>
             <h2 class="section-title">
-                        Why Renewals Are Mandatory
-                    </h2>
+                Why Is Timely Renewal Critical?
+            </h2>
             <p class="section-lede mx-auto">
-                    Federal trademark registrations do not automatically stay active forever. To maintain active protection and prevent permanent cancellation, the USPTO strictly requires brand owners to periodically submit official proof of ongoing commercial use between the 5th and 6th years, and every 10 years thereafter.
-                </p>
+                Federal trademark rights last indefinitely, but only if required maintenance filings are submitted on schedule.
+            </p>
         </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d1">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="3" y="5" width="18" height="16" rx="2"/>
-                            <path d="M3 9h18"/>
-                            <path d="M8 3v4"/>
-                            <path d="M16 3v4"/>
-                        </svg>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                            <path d="M9 12l2 2 4-4" />
+                        </svg> -->
+                        <div class="howto-num">
+                            01
+                        </div>
                     </div>
                     <h3>
-                        Deadline Tracking
+                        Prevent Cancellation
                     </h3>
                     <p class="mb-0">
-                        We calendar every USPTO maintenance and renewal date for your mark automatically.
+                        Missing USPTO filing windows causes automatic expiration. Timely renewal ensures protection never lapses.
                     </p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d2">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
-                            <path d="M14 3v5h5"/>
-                            <path d="M9 13h6"/>
-                            <path d="M9 17h6"/>
-                        </svg>
+                        <div class="howto-num">
+                            02
+                        </div>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M8 4h8v4a4 4 0 0 1-8 0z" />
+                            <path d="M8 6H5a3 3 0 0 0 3 3" />
+                            <path d="M16 6h3a3 3 0 0 1-3 3" />
+                            <path d="M12 12v4" />
+                            <path d="M9 20h6" />
+                            <path d="M10 16h4" />
+                        </svg> -->
                     </div>
                     <h3>
-                        Section 8 Declarations
+                        Preserve Priority Ownership
                     </h3>
                     <p class="mb-0">
-                        We prepare and file your 5&ndash;6 year declaration of continued use.
+                        Continuous renewals protect your original filing date, keeping competitors from taking your brand name or logo.
                     </p>
                 </div>
             </div>
             <div class="col-md-6 col-lg-4">
                 <div class="card-ms reveal d3">
                     <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
-                            <path d="M21 3v5h-5"/>
-                            <path d="M21 12a9 9 0 0 1-15 6.7L3 16"/>
-                            <path d="M3 21v-5h5"/>
-                        </svg>
+                        <div class="howto-num">
+                            03
+                        </div>
+                        <!-- <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="9" r="6" />
+                            <path d="M9 14l-2 7 5-3 5 3-2-7" />
+                        </svg> -->
                     </div>
                     <h3>
-                        Section 9 Renewals
+                        Avoid Surcharges &amp; Re-Filing
                     </h3>
                     <p class="mb-0">
-                        We handle your 10-year renewal and every renewal thereafter.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card-ms reveal d1">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
-                            <path d="M14 3v5h5"/>
-                            <path d="M9 15l2 2 4-4"/>
-                        </svg>
-                    </div>
-                    <h3>
-                        Proof of Use Prep
-                    </h3>
-                    <p class="mb-0">
-                        We help you compile the specimens the USPTO requires to prove ongoing use.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card-ms reveal d2">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M13 2L4 14h7l-1 8 9-12h-7z"/>
-                        </svg>
-                    </div>
-                    <h3>
-                        Early Reminders
-                    </h3>
-                    <p class="mb-0">
-                        You get reminders well before each grace period closes — never a last-minute scramble.
-                    </p>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="card-ms reveal d3">
-                    <div class="card-ic">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3v18"/>
-                            <path d="M6 21h12"/>
-                            <path d="M3 8l3-4 3 4"/>
-                            <path d="M15 8l3-4 3 4"/>
-                            <path d="M3 8a3 3 0 0 0 6 0"/>
-                            <path d="M15 8a3 3 0 0 0 6 0"/>
-                        </svg>
-                    </div>
-                    <h3>
-                        Attorney Review
-                    </h3>
-                    <p class="mb-0">
-                        Every maintenance filing is checked by an attorney before submission.
+                        Filing within the primary window saves your business from expensive late fees, penalties, or re-applying from scratch.
                     </p>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
+<section class="section bg-soft">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 reveal">
+                <h2 class="section-title">
+                    Why Renewals Are Mandatory
+                </h2>
+                <p>
+                    Federal trademark registrations do not automatically stay active forever. To maintain active protection and prevent permanent cancellation, the USPTO strictly requires brand owners to periodically submit official proof of ongoing commercial use between the 5th and 6th years, and every 10 years thereafter.
+                </p>
+                <p>
+                    <b>KEY INSIGHT:</b>
+                    Missing USPTO deadlines causes immediate trademark cancellation, losing your nationwide rights to competitors.
+                </p>
+
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="contact.php" class="btn btn-primary btn-icon ">
+                        Start Renewal
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14" />
+                            <path d="M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                    <a href="about.php" class="btn btn-outline-navy btn-lg">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="hero-photo mb-4 reveal" style="aspect-ratio:16/10;">
+                    <img src="assets/img/services/extension.webp" alt="USA Trademark Expert about section" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- ============ Pricing ============ -->
-<section class="section">
+
+<?php render_component('packages'); ?>
+
+<!-- ============ Why register ============ -->
+
+<section class="section bg-soft">
     <div class="container">
         <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3v18"/>
-                    <path d="M6 21h12"/>
-                    <path d="M3 8l3-4 3 4"/>
-                    <path d="M15 8l3-4 3 4"/>
-                    <path d="M3 8a3 3 0 0 0 6 0"/>
-                    <path d="M15 8a3 3 0 0 0 6 0"/>
-                </svg>
-                Packages
-            </span>
             <h2 class="section-title">
-                    Clear Packages, Complete Protection
-                </h2>
-            <p class="section-lede mx-auto">
-                    Choose the level of legal support and filing expertise that matches your business goals.
-                </p>
+                Key Renewal Milestones Required by Law
+            </h2>
         </div>
-        <div class="row justify-content-center">
-            <div class="col-md-8 col-lg-5">
-                <div class="price-card featured reveal">
-                    <div class="price-name">
-                        Basic Package
-                    </div>
-                    <p class="price-desc">
-                        Straightforward filing tools to get your application officially submitted.
-                    </p>
-                    <div class="price-badge">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                            <path d="M9 12l2 2 4-4"/>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-6">
+                <div class="card-ms reveal d1">
+                    <div class="card-ic">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
+                            <path d="M9 12l2 2 4-4" />
                         </svg>
-                        USA Trademark Expert Guarantee
                     </div>
-                    <div class="price-from">
-                        Starting from
-                    </div>
-                    <div class="price-amt">
-                        $49
-                    </div>
-                    <div class="price-gov">
-                        + USPTO maintenance fee per class
-                    </div>
-                                        <ul class="price-feats">
+                    <h3>
+                        5th-6th Year Declaration (Section 8)
+                    </h3>
+                    <ul class="mt-3">
                         <li>
-                            <strong>
-                                Federal Database Direct-Hit Search
-                            </strong>
-                            <span>
-                                We scan the USPTO registry to check your mark’s availability and flag immediate conflicts.
-                            </span>
+                            Verifies commercial use in years 1–5.
                         </li>
                         <li>
-                            <strong>
-                                Custom Legal Classification
-                            </strong>
-                            <span>
-                                Our team reviews the USPTO ID manual to precisely categorize your goods and services for maximum protection.
-                            </span>
+                            Option to file Section 15 for incontestable status.
+                        </li>
+                        <li>
+                            Required to keep mark active until year 10.
                         </li>
                     </ul>
-                    <a href="#request" class="btn btn-primary w-100">
-                        Start My Trademark Renewal
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-6">
+                <div class="card-ms reveal d2">
+                    <h3>
+                        10-Year Renewal &amp; Extension (Section 8 &amp; 9)
+                    </h3>
+                    <p class="mb-0">
+                        Every decade, trademark owners must file a combined Section 8 Declaration of Use and Section 9 Application for Renewal. This maintains your exclusive federal ownership indefinitely, guaranteeing that your brand remains permanently protected across all 50 states.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ Why search ============ -->
+
+<!-- <section class="section">
+    <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-5">
+                <div class="hero-photo reveal" style="aspect-ratio:16/13;">
+                    <img src="assets/img/usatrademark-old/services/extension.webp" alt="A researcher reviewing trademark search results" loading="lazy">
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="reveal d1">
+                    <span class="section-eyebrow">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7" />
+                            <path d="M21 21l-4.3-4.3" />
+                        </svg>
+                        Trademark search
+                    </span>
+                    <h2 class="section-title">
+                        Why Search First?
+                    </h2>
+                    <p class="section-lede mb-4">
+                        Before submitting your official application, verifying that your brand name or logo is truly available is critical. A pre-filing clearance search identifies existing registrations and confusingly similar marks, helping you avoid immediate USPTO rejections, non-refundable government fees, and mandatory rebranding later.
+                    </p>
+                    <div class="howto mb-0">
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9" />
+                                    <path d="M12 7v5l3 2" />
+                                </svg>
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Saves Time
+                                </h4>
+                                <p>
+                                    In order to avoid legal disputes, it is important to register your trademark which can save you valuable time.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 3v18" />
+                                    <path d="M6 21h12" />
+                                    <path d="M3 8l3-4 3 4" />
+                                    <path d="M15 8l3-4 3 4" />
+                                    <path d="M3 8a3 3 0 0 0 6 0" />
+                                    <path d="M15 8a3 3 0 0 0 6 0" />
+                                </svg>
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Saves Money
+                                </h4>
+                                <p>
+                                    Legal protection reduces the risk of expensive legal battles, including litigation costs and potential damages.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="howto-step">
+                            <div class="howto-num">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </div>
+                            <div class="howto-body">
+                                <h4>
+                                    Protect from Imitators
+                                </h4>
+                                <p>
+                                    It serves as a powerful deterrent against individuals or businesses attempting to steal or infringe upon your brand.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="trademark-search.php" class="btn btn-outline-navy mt-4">
+                        View More
                     </a>
                 </div>
             </div>
         </div>
     </div>
-</section>
-<!-- ============ Why renew ============ -->
-<section class="section bg-soft">
-    <div class="container">
-        <div class="text-center mb-5 reveal">
-            <span class="section-eyebrow">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
-                    <path d="M9 12l2 2 4-4"/>
-                </svg>
-                Why it matters
-            </span>
-            <h2 class="section-title">
-                Why Renew Your Trademark on Time?
-            </h2>
-            <p class="section-lede mx-auto">
-                A missed deadline can undo years of brand-building — here&rsquo;s what staying current protects:
-            </p>
-        </div>
-        <div class="row justify-content-center">
-            <div class="col-lg-9">
-                <div class="row g-3 reveal">
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Avoid permanent cancellation of your registration
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Preserve your original filing date and priority
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Stay compliant with Section 8, 9, and 15 requirements
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Keep continuous, provable protection for your brand
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Retain the right to enforce your mark in federal court
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul class="ticklist mb-0">
-                            <li class="mb-0">
-                                Avoid the cost and delay of filing all over again
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="cta-band mt-5 reveal">
-            <h2>
-                Keep Your Trademark Protected Today!
-            </h2>
-            <a href="contact.php" class="btn btn-accent btn-lg btn-icon">
-                Consult a Trademark Expert
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14"/>
-                    <path d="M13 6l6 6-6 6"/>
-                </svg>
-            </a>
-        </div>
-    </div>
-</section>
-<!-- ============ FAQ ============ -->
+</section> -->
+
+<!-- ============ Testimonials ============ -->
+
 <section class="section">
     <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-9">
-                <div class="text-center mb-5 reveal">
-                    <span class="section-eyebrow">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z"/>
-                        </svg>
-                        FAQ
-                    </span>
-                    <h2 class="section-title">
-                        Frequently Asked Questions
-                    </h2>
-                    <p class="section-lede mx-auto">
-                        Any queries? We&rsquo;re here to help you protect your brand.
-                    </p>
-                </div>
-                <div class="accordion accordion-ms reveal" id="renFaq">
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#rnf0">
-                                    How long does a federal trademark registration last?
-                                </button>
-                        </h3>
-                        <div id="rnf0" class="accordion-collapse collapse show" data-bs-parent="#renFaq">
-                            <div class="accordion-body">
-                                    <p>A federal trademark registration can last indefinitely, provided you file required maintenance documents with the USPTO at specific time intervals and continue using the mark in commerce.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rnf1">
-                                    When do I need to submit my first trademark maintenance filing?
-                                </button>
-                        </h3>
-                        <div id="rnf1" class="accordion-collapse collapse " data-bs-parent="#renFaq">
-                            <div class="accordion-body">
-                                    <p>Your first mandatory filing occurs between the 5th and 6th years after registration. You must submit a Section 8 Declaration of Continued Use proving your brand is still active in the market.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rnf2">
-                                    What is the difference between a Section 8 and Section 9 filing?
-                                </button>
-                        </h3>
-                        <div id="rnf2" class="accordion-collapse collapse " data-bs-parent="#renFaq">
-                            <div class="accordion-body">
-                                    <p>A Section 8 Declaration is a sworn statement confirming continuous commercial use, while a Section 9 Application is a formal request to renew the registration for another 10-year period.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rnf3">
-                                    What happens if I miss my renewal deadline?
-                                </button>
-                        </h3>
-                        <div id="rnf3" class="accordion-collapse collapse " data-bs-parent="#renFaq">
-                            <div class="accordion-body">
-                                    <p>The USPTO provides a 6-month grace period after the deadline, though late filings incur additional government surcharges. If the grace period expires without filing, your registration is permanently canceled.</p>
-                                </div>
-                        </div>
-                    </div>
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rnf4">
-                                    What is a Section 15 Declaration of Incontestability?
-                                </button>
-                        </h3>
-                        <div id="rnf4" class="accordion-collapse collapse " data-bs-parent="#renFaq">
-                            <div class="accordion-body">
-                                    <p>After 5 consecutive years of active registration, you can file a Section 15 declaration alongside Section 8. This grants your mark "Incontestable" status, making it immune to most third-party legal challenges.</p>
-                                </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- ============ Testimonials ============ -->
-<section class="section bg-soft">
-    <div class="container">
         <div class="text-center mb-5 reveal">
             <span class="section-eyebrow">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M7 7h4v6a4 4 0 0 1-4 4"/>
-                    <path d="M15 7h4v6a4 4 0 0 1-4 4"/>
+                    <path d="M7 7h4v6a4 4 0 0 1-4 4" />
+                    <path d="M15 7h4v6a4 4 0 0 1-4 4" />
                 </svg>
-                Testimonials
+                Client testimonials
             </span>
             <h2 class="section-title">
-                    Trusted Renewal &amp; Maintenance Support
-                </h2>
-            <p class="section-lede mx-auto">
-                We are proud to receive positive feedback, which reflects our commitment to excellence.
-            </p>
+                Trusted Renewal &amp; Maintenance Support
+            </h2>
         </div>
         <div class="row g-4">
             <div class="col-md-6 col-lg-4">
@@ -607,19 +867,19 @@ declare(strict_types=1);
                         ★★★★★
                     </div>
                     <p>
-                            USA Trademark Expert handled our 5-year Section 8 filing flawlessly. They audited our specimen of use and submitted everything to the USPTO with zero hassle.
-                        </p>
+                        USA Trademark Expert handled our 5-year Section 8 filing flawlessly. They audited our specimen of use and submitted everything to the USPTO with zero hassle.
+                    </p>
                     <div class="tst-who">
                         <span class="tst-avatar">
                             JS
                         </span>
                         <div>
                             <div class="tst-name">
-                            H. Sterling
-                        </div>
+                                H. Sterling
+                            </div>
                             <div class="tst-role">
-                            Operations Director
-                        </div>
+                                Operations Director
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -630,19 +890,19 @@ declare(strict_types=1);
                         ★★★★★
                     </div>
                     <p>
-                            We almost missed our 10-year renewal window, but their team flagged it in time, prepared our combined Section 8 &amp; 9 papers, and saved us from major USPTO late penalties.
-                        </p>
+                        We almost missed our 10-year renewal window, but their team flagged it in time, prepared our combined Section 8 &amp; 9 papers, and saved us from major USPTO late penalties.
+                    </p>
                     <div class="tst-who">
                         <span class="tst-avatar">
                             SB
                         </span>
                         <div>
                             <div class="tst-name">
-                            E. Nygard
-                        </div>
+                                E. Nygard
+                            </div>
                             <div class="tst-role">
-                            Brand Founder
-                        </div>
+                                Brand Founder
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -653,65 +913,19 @@ declare(strict_types=1);
                         ★★★★★
                     </div>
                     <p>
-                            Filing our Declaration of Incontestability through them was seamless. Clear guidance on commercial proof and incredibly fast processing from start to finish.
-                        </p>
+                        Filing our Declaration of Incontestability through them was seamless. Clear guidance on commercial proof and incredibly fast processing from start to finish.
+                    </p>
                     <div class="tst-who">
                         <span class="tst-avatar">
                             EL
                         </span>
                         <div>
                             <div class="tst-name">
-                            A. Patel
-                        </div>
+                                A. Patel
+                            </div>
                             <div class="tst-role">
-                            E-Commerce Owner
-                        </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d1">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                            USA Trademark Expert handled our 5-year Section 8 filing flawlessly. They audited our specimen of use and submitted everything to the USPTO with zero hassle.
-                        </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            PR
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                            H. Sterling
-                        </div>
-                            <div class="tst-role">
-                            Operations Director
-                        </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-                <div class="tst-card reveal d2">
-                    <div class="tst-stars">
-                        ★★★★★
-                    </div>
-                    <p>
-                            We almost missed our 10-year renewal window, but their team flagged it in time, prepared our combined Section 8 &amp; 9 papers, and saved us from major USPTO late penalties.
-                        </p>
-                    <div class="tst-who">
-                        <span class="tst-avatar">
-                            MG
-                        </span>
-                        <div>
-                            <div class="tst-name">
-                            E. Nygard
-                        </div>
-                            <div class="tst-role">
-                            Brand Founder
-                        </div>
+                                E-Commerce Owner
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -719,174 +933,31 @@ declare(strict_types=1);
         </div>
     </div>
 </section>
-<!-- ============ Request form ============ -->
-<?php if (false): ?>
-<section class="section" id="request">
+
+<!-- ============ FAQ ============ -->
+
+<section class="section bg-soft">
     <div class="container">
-        <div class="row g-5 align-items-center">
-            <div class="col-lg-5 reveal">
-                <span class="section-eyebrow">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect x="3" y="5" width="18" height="14" rx="2"/>
-                        <path d="M3 7l9 6 9-6"/>
-                    </svg>
-                    Get started
-                </span>
-                <h2 class="section-title">
-                    Ready to Protect Your Brand?
-                </h2>
-                <p class="section-lede">
-                    Share your registration and we&rsquo;ll monitor every upcoming deadline for free, then handle the filing when the window opens.
-                </p>
-                <ul class="ticklist mt-4">
-                    <li>
-                        <a href="tel:+18776461464">
-                            +1 (877) 646-1464
-                        </a>
-                    </li>
-                    <li>
-                        <a href="mailto:support@usatrademarkexpert.com">
-                            support@usatrademarkexpert.com
-                        </a>
-                    </li>
-                    <li>
-                        Mon–Fri, 8am–8pm ET
-                    </li>
-                </ul>
-            </div>
-            <div class="col-lg-7">
-                <form class="form-shell" data-validate novalidate>
-                    <div class="form-body">
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <label class="form-label">
-                                    Your Name
-                                    <span class="text-danger">
-                                        *
-                                    </span>
-                                </label>
-                                <input type="text" class="form-control" name="name" required placeholder="Jane Founder">
-                                <div class="invalid-feedback">
-                                    Please enter your name.
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label">
-                                    Your Phone Number
-                                    <span class="text-danger">
-                                        *
-                                    </span>
-                                </label>
-                                <input type="tel" class="form-control" name="phone" required placeholder="(555) 123-4567">
-                                <div class="invalid-feedback">
-                                    Enter a valid phone number.
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label">
-                                    Your Email Address
-                                    <span class="text-danger">
-                                        *
-                                    </span>
-                                </label>
-                                <input type="email" class="form-control" name="email" required placeholder="you@company.com">
-                                <div class="invalid-feedback">
-                                    Enter a valid email.
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <label class="form-label">
-                                    Registration or mark
-                                    <span class="text-danger">
-                                        *
-                                    </span>
-                                </label>
-                                <input type="text" class="form-control" name="mark" required placeholder="Reg. no. or trademark name">
-                                <div class="invalid-feedback">
-                                    This field is required.
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <label class="form-label">
-                                    Your Message
-                                </label>
-<textarea class="form-control" name="message" placeholder="Tell us a bit about your registration or upcoming deadline…"></textarea>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="c1" name="consent" required>
-                                    <label class="form-check-label form-note" for="c1">
-                                        I agree to the
-                                        <a href="terms.php">
-                                            Terms
-                                        </a>
-                                        and
-                                        <a href="privacy-policy.php">
-                                            Privacy Policy
-                                        </a>
-                                        .
-                                    </label>
-                                    <div class="invalid-feedback">
-                                        Please accept to continue.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <button type="submit" class="btn btn-primary btn-lg w-100 btn-icon">
-                                    Track My Renewals
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M5 12h14"/>
-                                        <path d="M13 6l6 6-6 6"/>
-                                    </svg>
-                                </button>
-                                <p class="form-note text-center mt-2">
-                                    No obligation. A specialist replies within one business day.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="form-success">
-                        <div class="fs-ic">
-                            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20 6L9 17l-5-5"/>
-                            </svg>
-                        </div>
-                        <h3>
-                            Request received!
-                        </h3>
-                        <p class="mb-1">
-                            Thanks — we'll be in touch within one business day.
-                        </p>
-                        <p class="form-note">
-                            A confirmation is on its way to your inbox.
-                        </p>
-                    </div>
-                </form>
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="text-center mb-5 reveal">
+                    <span class="section-eyebrow">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
+                        </svg>
+                        FAQ
+                    </span>
+                    <h2 class="section-title">
+                        Frequently Asked Questions
+                    </h2>
+                </div>
+                <?php
+                render_page_faq('trademark-renewal');
+                ?>
             </div>
         </div>
     </div>
 </section>
-<?php endif; ?>
-<!-- ============ Closing CTA ============ -->
-<?php if (false): ?>
-<section class="section pt-0">
-    <div class="container">
-        <div class="cta-band reveal">
-            <h2>
-                Start your Trademark Renewal Now
-            </h2>
-            <p class="mb-4">
-                Keep the brand you already built — one missed window can cancel a registration you spent years earning.
-            </p>
-            <a href="#request" class="btn btn-accent btn-lg btn-icon">
-                Get Started Now
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14"/>
-                    <path d="M13 6l6 6-6 6"/>
-                </svg>
-            </a>
-        </div>
-    </div>
-</section>
-<?php endif; ?>
-<?php /* Source service pages do not include this extra CTA. */ if (false): render_component('default-cta'); endif; ?>
+
+<?php /* Source service pages do not include this extra CTA. */ if (false): render_component('default-cta');
+endif; ?>

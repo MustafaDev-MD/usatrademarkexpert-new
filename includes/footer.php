@@ -5,13 +5,12 @@
                 <a href="index.php" class="foot-brand">
                     <img src="assets/img/usa-trademark-logo-white.png" alt="USA Trademark Expert" class="brand-logo brand-logo-foot">
                 </a>
-                <p>
-                    <!-- USA Trademark Expert provides software, informational tools, search analysis, document preparation, and administrative filing support. We do not provide legal advice, legal representation, or lawyer referral services. Review the
-                    <a href="terms.php">Terms of Service</a>
+                <p class="footer-disclosure">
+                    USA Trademark Expert is dedicated to providing businesses with dependable, efficient, and affordable trademark protection services where quality is our top priority. Please note that USA Trademark Expert offers software and informational tools only—we do not provide legal advice, engage in legal representation, or operate as a &quot;lawyer referral service.&quot; Please review our
+                    <a href="https://usatrademarkexpert.com/privacy-settings?tab=terms-of-service"><strong>Terms of Service</strong></a>
                     and
-                    <a href="privacy-policy.php">Privacy Policy</a>
-                    before using our platform. -->
-                    USA Trademark Expert is dedicated to providing businesses with dependable, efficient, and affordable trademark protection services where quality is our top priority. Please note that USA Trademark Expert offers software and informational tools only—we do not provide legal advice, engage in legal representation, or operate as a "lawyer referral service." Please review our <a href="terms.php">Terms of Service</a> and <a href="privacy-policy.php">Privacy Policy</a> before using our platform.
+                    <a href="https://usatrademarkexpert.com/privacy-settings?tab=privacy-policy"><strong>Privacy Policy</strong></a>
+                    before using our platform.
                 </p>
                 <!-- <div class="d-flex gap-2 mt-3">
                     <a href="#" class="soc" aria-label="LinkedIn">
@@ -53,10 +52,9 @@
                 <a class="foot-link" href="trademark-renewal.php">
                     Trademark Renewal
                 </a>
-                <?php if (false): ?>
                 <a class="foot-link" href="international-registration.php">
                     International Registration
-                </a><?php endif; ?>
+                </a>
                 <a class="foot-link" href="copyright-registration.php">
                     Copyright Registration
                 </a>
@@ -136,7 +134,7 @@
                 <?= date('Y') ?>
                 USA Trademark Expert, LLC. All rights reserved.
             </span>
-            <span class="d-flex gap-3">
+            <span class="footer-legal-links d-flex gap-3">
                 <a class="foot-link d-inline p-0" href="privacy-policy.php">
                     Privacy Policy
                 </a>

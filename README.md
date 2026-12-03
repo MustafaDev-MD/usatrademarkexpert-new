@@ -32,6 +32,7 @@ assets/
   photo.php               Existing image endpoint
 config/
   pages.php               Page titles, descriptions, canonical URLs, and template map
+  sections.php            Data for reusable process and FAQ sections
 docs/
   .htaccess               Prevents direct web access to project documentation
   DEPLOYMENT.md           GitHub Actions and Hostinger deployment guide
@@ -58,7 +59,7 @@ See [docs/PROJECT-STRUCTURE.md](docs/PROJECT-STRUCTURE.md) for how pages and com
 1. Add the page title, description, canonical path, and template key to `config/pages.php`.
 2. Create the page markup at `templates/pages/<page-key>.php`.
 3. Add a root entry point that calls `render_site_page('<page-key>')`.
-4. Keep repeated site-wide sections in `templates/components/` and call them with `render_component('<component-name>')`.
+4. Keep repeated sections in `templates/components/`, put their editable text and items in `config/sections.php`, and call them with `render_component('<component-name>', $data)`.
 
 Keep existing root `.php` URLs when editing current pages; navigation, forms, and search engines may already use them.
 

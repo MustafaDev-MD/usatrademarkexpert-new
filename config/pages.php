@@ -22,8 +22,8 @@ return [
         'template' => 'contact',
     ],
     'copyright-registration' => [
-        'title' => 'Copyright Registration — Protect Your Creative Work | USA Trademark Expert',
-        'description' => 'Register your original creative works — writing, art, music, film, photography, and software — with the U.S. Copyright Office. Guided filing, backed by real specialists.',
+        'title' => 'Copyright Registration Support | USA Trademark Expert',
+        'description' => 'Get help preparing copyright registration details and submission documents. Service fees and government charges are separate.',
         'canonical' => '/copyright-registration.php',
         'template' => 'copyright-registration',
     ],
@@ -82,8 +82,8 @@ return [
         'template' => 'trademark-registration',
     ],
     'trademark-renewal' => [
-        'title' => 'Trademark Renewal & Maintenance — Never Miss a Deadline | USA Trademark Expert',
-        'description' => 'Keep your trademark alive with on-time USPTO maintenance filings and renewals. We track every deadline so your registration never lapses. From $129 + gov. fee.',
+        'title' => 'Trademark Renewal Support | USA Trademark Expert',
+        'description' => 'Get administrative support for trademark maintenance and renewal documents. Confirm filing requirements, deadlines and separate government fees.',
         'canonical' => '/trademark-renewal.php',
         'template' => 'trademark-renewal',
     ],

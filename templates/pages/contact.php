@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 ?>
 
@@ -12,7 +13,7 @@ declare(strict_types=1);
         </div>
         <span class="section-eyebrow">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z"/>
+                <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
             </svg>
             Contact us
         </span>
@@ -27,13 +28,13 @@ declare(strict_types=1);
 <section class="section">
     <div class="container">
         <div class="row g-4 mb-5">
-            <div class="col-md-4">
+            <div class="col-md-3">
                 <div class="card-ms text-center reveal d1">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/phone.svg" alt="Phone contact" width="26" height="26">
                     </div>
                     <h3>
-                        Call us
+                        Phone
                     </h3>
                     <p class="mb-1">
                         <a href="tel:+14243672040" style="font-weight:600;">
@@ -41,11 +42,11 @@ declare(strict_types=1);
                         </a>
                     </p>
                     <p class="form-note mb-0">
-                        Mon–Fri, 9AM–6PM PST
+                        Mon-Fri (9AM-6PM PST)
                     </p>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-3">
                 <div class="card-ms text-center reveal d2">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/email.svg" alt="Email contact" width="26" height="26">
@@ -63,7 +64,7 @@ declare(strict_types=1);
                     </p>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-3">
                 <div class="card-ms text-center reveal d3">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/live-chat.svg" alt="Live chat" width="26" height="26">
@@ -73,11 +74,29 @@ declare(strict_types=1);
                     </h3>
                     <p class="mb-1">
                         <a href="#" style="font-weight:600;">
-                            Start a conversation
+                            We'd love to talk
                         </a>
                     </p>
                     <p class="form-note mb-0">
-                        Mon–Fri, 9AM–6PM PST
+                        Click here for a live session
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-ms text-center reveal d3">
+                    <div class="card-ic mx-auto">
+                        <img src="assets/img/usatrademark-old/contact/live-chat.svg" alt="Live chat" width="26" height="26">
+                    </div>
+                    <h3>
+                        Address
+                    </h3>
+                    <p class="mb-1">
+                        <a href="#" style="font-weight:600;">
+                            3550 Watt Ave,
+                        </a>
+                    </p>
+                    <p class="form-note mb-0">
+                        Sacramento, CA 95821
                     </p>
                 </div>
             </div>
@@ -86,8 +105,8 @@ declare(strict_types=1);
             <div class="col-lg-5 reveal">
                 <span class="section-eyebrow">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <rect x="3" y="5" width="18" height="14" rx="2"/>
-                        <path d="M3 7l9 6 9-6"/>
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" />
                     </svg>
                     Send a message
                 </span>
@@ -114,8 +133,8 @@ declare(strict_types=1);
                 <div class="guarantee mt-4">
                     <span class="g-ic">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/>
-                            <circle cx="12" cy="10" r="2.5"/>
+                            <path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z" />
+                            <circle cx="12" cy="10" r="2.5" />
                         </svg>
                     </span>
                     <div>
@@ -131,7 +150,8 @@ declare(strict_types=1);
                 </div>
             </div>
             <div class="col-lg-7">
-                <form class="form-shell" data-validate novalidate>
+                <form id="contact-form" class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                    <?php render_form_security_fields('contact'); ?>
                     <div class="form-body">
                         <div class="row g-3">
                             <div class="col-md-6">
@@ -196,7 +216,7 @@ declare(strict_types=1);
                                         *
                                     </span>
                                 </label>
-<textarea class="form-control" name="message" required placeholder="Tell us about your brand and how we can help…"></textarea>
+                                <textarea class="form-control" name="message" required placeholder="Tell us about your brand and how we can help…"></textarea>
                                 <div class="invalid-feedback">
                                     Please include a short message.
                                 </div>
@@ -224,8 +244,8 @@ declare(strict_types=1);
                                 <button type="submit" class="btn btn-primary btn-lg w-100 btn-icon">
                                     Send Message
                                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M5 12h14"/>
-                                        <path d="M13 6l6 6-6 6"/>
+                                        <path d="M5 12h14" />
+                                        <path d="M13 6l6 6-6 6" />
                                     </svg>
                                 </button>
                             </div>
@@ -234,7 +254,7 @@ declare(strict_types=1);
                     <div class="form-success">
                         <div class="fs-ic">
                             <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M20 6L9 17l-5-5"/>
+                                <path d="M20 6L9 17l-5-5" />
                             </svg>
                         </div>
                         <h3>
@@ -248,6 +268,27 @@ declare(strict_types=1);
                         </p>
                     </div>
                 </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section bg-soft" id="faq">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5 reveal">
+                <span class="section-eyebrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z" />
+                    </svg>
+                    FAQ
+                </span>
+                <h2 class="section-title">
+                    Frequently Asked Questions
+                </h2>
+            </div>
+            <div class="col-lg-7">
+                <?php render_page_faq('contact'); ?>
             </div>
         </div>
     </div>

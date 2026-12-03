@@ -8,3 +8,7 @@
 </script>
 <script src="assets/js/custom.js">
 </script>
+<?php if (($pageName ?? '') === 'trademark-search'): ?>
+<script src="assets/js/trademark-search.js?v=20261203-search-v1">
+</script>
+<?php endif; ?>
