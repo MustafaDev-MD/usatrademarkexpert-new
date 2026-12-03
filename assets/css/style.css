@@ -11,6 +11,7 @@
     --ms-cream: #FFE6D8;
     --ms-cream-2: #FFE6D8;
     --ms-paper: #FFE6D8;
+    --ms-section-bg: #FFF1EB;
     --ms-line: #37271E;
     --ms-line-2: #37271E;
     --ms-ink: #5D2706;
@@ -151,6 +152,12 @@ p {
     background: var(--ms-cream-2);
 }
 
+/* Light peach is reserved for section backgrounds only. */
+.section.bg-soft,
+.section.bg-cream2 {
+    background: var(--ms-section-bg);
+}
+
 .bg-navy {
     background: var(--ms-navy);
     color: #FFE6D8;
@@ -206,8 +213,8 @@ p {
 }
 
 .btn-accent {
-    background: var(--ms-navy);
-    color: #FFE6D8;
+    background: var(--ms-cream);
+    color: var(--ms-line);
 }
 
 .btn-accent:hover {
@@ -489,16 +496,21 @@ p {
     color: #FFE6D8;
 }
 
-.hero .btn-outline-navy {
-    border-color: rgba(255, 255, 255, .7);
-    color: #fff;
-    background: transparent;
+.hero .hero-cta-row .btn-outline-navy {
+    border-color: var(--ms-ink);
+    color: var(--ms-ink);
+    background: var(--ms-section-bg);
 }
 
-.hero .btn-outline-navy:hover {
-    background: rgba(255, 255, 255, .14);
-    border-color: #fff;
-    color: #fff;
+.hero .hero-cta-row .btn-outline-navy:hover {
+    background: var(--ms-ink);
+    border-color: var(--ms-ink);
+    color: var(--ms-section-bg);
+}
+
+.hero .hero-cta-row .btn-outline-navy:focus-visible {
+    outline: 3px solid var(--ms-ink);
+    outline-offset: 3px;
 }
 
 @media (max-width:991px) {
@@ -1671,7 +1683,7 @@ p {
    ============================================================ */
 
 .page-hero {
-    background: var(--ms-cream);
+    background: var(--ms-section-bg);
     padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(2rem, 4vw, 3.5rem);
     border-bottom: 1px solid var(--ms-line);
 }

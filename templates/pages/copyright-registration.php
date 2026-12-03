@@ -41,7 +41,7 @@ $copyrightTestimonials = [
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <div class="breadcrumb-ms">
-                    <a href="index.php">Home</a> / <a href="index.php#services">Services</a> / Copyright Registration
+                    <a href="./">Home</a> / <a href="./#services">Services</a> / Copyright Registration
                 </div>
                 <span class="section-eyebrow">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -58,7 +58,7 @@ $copyrightTestimonials = [
                     <li>Deposit Copy Filing: Professional submission of<br> work descriptions and deposit copies.</li>
                 </ul>
                 <div class="hero-cta-row mt-4">
-                    <a href="contact.php" class="btn btn-primary btn-lg btn-icon">Register Copyright Now
+                    <a href="contact" class="btn btn-primary btn-lg btn-icon">Register Copyright Now
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
@@ -105,13 +105,13 @@ $copyrightTestimonials = [
                 <p>From literary works, software code, and graphic designs to digital media, official copyright registration shields your creative output from unauthorized copying and distribution. It establishes an indisputable public record of ownership, deters potential infringers, and empowers you to legally enforce your rights and claim monetary damages.</p>
                 <p><b>KEY INSIGHT:</b> Registering within 3 months of publication entitles you to up to $150k in statutory damages plus legal fee recovery.</p>
                 <div class="d-flex flex-wrap gap-2">
-                    <a href="contact.php" class="btn btn-primary btn-icon">Protect Your Content
+                    <a href="contact" class="btn btn-primary btn-icon">Protect Your Content
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
-                    <a href="about.php" class="btn btn-outline-navy btn-lg">Learn More</a>
+                    <a href="about" class="btn btn-outline-navy btn-lg">Learn More</a>
                 </div>
             </div>
             <div class="col-lg-6">

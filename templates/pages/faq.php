@@ -6,7 +6,7 @@ declare(strict_types=1);
 <section class="page-hero">
     <div class="container text-center">
         <div class="breadcrumb-ms">
-            <a href="index.php">
+            <a href="./">
                 Home
             </a>
             / FAQ
@@ -22,7 +22,7 @@ declare(strict_types=1);
         </h1>
         <p class="lede mx-auto">
             Expert guidance on safeguarding your business assets—from brand names and logos to original creative content.
-            <a href="contact.php">
+            <a href="contact">
                 Ask our team →
             </a>
         </p>
@@ -81,7 +81,7 @@ declare(strict_types=1);
                         <p class="form-note mb-3">
                             Our specialists answer trademark questions every business day.
                         </p>
-                        <a href="contact.php" class="btn btn-primary btn-sm">
+                        <a href="contact" class="btn btn-primary btn-sm">
                             Contact us
                         </a>
                     </div>

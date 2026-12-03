@@ -2,8 +2,8 @@
 /** @var string $pageName */
 
 require_once __DIR__ . '/site-config.php';
-$activePage = basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
-$servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehensive-search.php', 'trademark-monitoring.php', 'office-action-response.php', 'trademark-renewal.php', 'international-registration.php', 'copyright-registration.php'];
+$activePage = $pageName ?? 'index';
+$servicePages = ['trademark-registration', 'trademark-search', 'comprehensive-search', 'trademark-monitoring', 'office-action-response', 'trademark-renewal', 'international-registration', 'copyright-registration'];
 ?>
 <body data-page="<?= site_escape($pageName) ?>">
     <div class="d-none d-lg-block" style="background:#FFC56B;color:#5D2706;font-size:.85rem;">
@@ -48,7 +48,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
     </div>
     <nav class="navbar navbar-expand-lg ms-nav sticky-top" id="mainNav">
         <div class="container">
-            <a class="ms-brand" href="index.php">
+            <a class="ms-brand" href="./">
                 <img src="assets/img/usa-trademark-logo.png" alt="USA Trademark Expert" class="brand-logo">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
@@ -63,7 +63,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                         </a>
                         <ul class="dropdown-menu">
                             <li>
-                                <a class="dropdown-item" href="trademark-registration.php">
+                                <a class="dropdown-item" href="trademark-registration">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/>
@@ -81,7 +81,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="trademark-search.php">
+                                <a class="dropdown-item" href="trademark-search">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <circle cx="11" cy="11" r="7"/>
@@ -99,7 +99,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="comprehensive-search.php">
+                                <a class="dropdown-item" href="comprehensive-search">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <circle cx="12" cy="12" r="9"/>
@@ -118,7 +118,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="trademark-monitoring.php">
+                                <a class="dropdown-item" href="trademark-monitoring">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <circle cx="12" cy="12" r="9"/>
@@ -137,7 +137,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="office-action-response.php">
+                                <a class="dropdown-item" href="office-action-response">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
@@ -157,7 +157,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="trademark-renewal.php">
+                                <a class="dropdown-item" href="trademark-renewal">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <path d="M3 12a9 9 0 0 1 15-6.7L21 8"/>
@@ -177,7 +177,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item<?= $activePage === 'international-registration.php' ? ' active' : '' ?>" href="international-registration.php"<?= $activePage === 'international-registration.php' ? ' aria-current="page"' : '' ?>>
+                                <a class="dropdown-item<?= $activePage === 'international-registration' ? ' active' : '' ?>" href="international-registration"<?= $activePage === 'international-registration' ? ' aria-current="page"' : '' ?>>
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <circle cx="12" cy="12" r="9"/>
@@ -196,7 +196,7 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                                 </a>
                             </li>
                             <li>
-                                <a class="dropdown-item" href="copyright-registration.php">
+                                <a class="dropdown-item" href="copyright-registration">
                                     <span class="di-ic">
                                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                             <path d="M7 7h4v6a4 4 0 0 1-4 4"/>
@@ -216,31 +216,31 @@ $servicePages = ['trademark-registration.php', 'trademark-search.php', 'comprehe
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link<?= in_array($activePage, ['pricing.php'], true) ? ' active' : '' ?>" href="index.php#pricing">
+                        <a class="nav-link<?= in_array($activePage, ['pricing'], true) ? ' active' : '' ?>" href="./#pricing">
                             Pricing
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link<?= in_array($activePage, ['about.php'], true) ? ' active' : '' ?>" href="about.php">
+                        <a class="nav-link<?= in_array($activePage, ['about'], true) ? ' active' : '' ?>" href="about">
                             About
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link<?= in_array($activePage, ['faq.php'], true) ? ' active' : '' ?>" href="faq.php">
+                        <a class="nav-link<?= in_array($activePage, ['faq'], true) ? ' active' : '' ?>" href="faq">
                             FAQ
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link<?= in_array($activePage, ['contact.php'], true) ? ' active' : '' ?>" href="contact.php">
+                        <a class="nav-link<?= in_array($activePage, ['contact'], true) ? ' active' : '' ?>" href="contact">
                             Contact
                         </a>
                     </li>
                 </ul>
                 <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
-                    <a href="trademark-search.php" class="btn btn-outline-navy btn-sm">
+                    <a href="trademark-search" class="btn btn-outline-navy btn-sm">
                         Free Search
                     </a>
-                    <a href="trademark-registration.php" class="btn btn-primary btn-sm btn-icon">
+                    <a href="trademark-registration" class="btn btn-primary btn-sm btn-icon">
                         Get Started
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14"/>

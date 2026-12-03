@@ -7,11 +7,11 @@ declare(strict_types=1);
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <div class="breadcrumb-ms">
-                    <a href="index.php">
+                    <a href="./">
                         Home
                     </a>
                     /
-                    <a href="index.php#services">
+                    <a href="./#services">
                         Services
                     </a>
                     / International Registration
@@ -78,7 +78,7 @@ declare(strict_types=1);
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
-                    <a href="index.php#pricing" class="btn btn-outline-navy btn-lg">
+                    <a href="./#pricing" class="btn btn-outline-navy btn-lg">
                         See pricing
                     </a>
                 </div>
@@ -355,7 +355,7 @@ render_component('process-steps', ['section' => $sectionCatalog['process_steps']
                 </ul>
             </div>
             <div class="col-lg-7">
-                <form class="form-shell" method="POST" action="form-submit.php" data-server-submit novalidate>
+                <form class="form-shell" method="POST" action="form-submit" data-server-submit novalidate>
                     <?php render_form_security_fields('international-registration'); ?>
                     <div class="form-body">
                         <div class="row g-3">
@@ -434,11 +434,11 @@ render_component('process-steps', ['section' => $sectionCatalog['process_steps']
                                     <input class="form-check-input" type="checkbox" id="c1" name="consent" required>
                                     <label class="form-check-label form-note" for="c1">
                                         I agree to the
-                                        <a href="terms.php">
+                                        <a href="terms">
                                             Terms
                                         </a>
                                         and
-                                        <a href="privacy-policy.php">
+                                        <a href="privacy-policy">
                                             Privacy Policy
                                         </a>
                                         .

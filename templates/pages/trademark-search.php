@@ -8,11 +8,11 @@ declare(strict_types=1);
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <div class="breadcrumb-ms">
-                    <a href="index.php">
+                    <a href="./">
                         Home
                     </a>
                     /
-                    <a href="index.php#services">
+                    <a href="./#services">
                         Services
                     </a>
                     / Trademark Search
@@ -160,14 +160,14 @@ declare(strict_types=1);
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
-                    <a href="contact.php" class="btn btn-primary btn-icon ">
+                    <a href="contact" class="btn btn-primary btn-icon ">
                         Discuss a Comprehensive Search
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
-                    <a href="comprehensive-search.php" class="btn btn-outline-navy btn-lg">
+                    <a href="comprehensive-search" class="btn btn-outline-navy btn-lg">
                         Explore Search Coverage
                     </a>
                 </div>
@@ -304,7 +304,7 @@ declare(strict_types=1);
                         <p class="price-desc mt-3 flex-grow-1">
                             Perform a comprehensive search for your name, slogan, or logo through federal and all 50 states. After completion, you will receive a detailed report showing similar trademarks.
                         </p>
-                        <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
+                        <a href="comprehensive-search" class="btn btn-outline-navy w-100">
                             View More
                         </a>
                     </div>
@@ -330,7 +330,7 @@ declare(strict_types=1);
                         <p class="price-desc mt-3 flex-grow-1">
                             Our comprehensive search explores Federal, State, and Common Law sources to locate potential existing usage of your mark.
                         </p>
-                        <a href="comprehensive-search.php" class="btn btn-primary w-100">
+                        <a href="comprehensive-search" class="btn btn-primary w-100">
                             View More
                         </a>
                     </div>
@@ -356,7 +356,7 @@ declare(strict_types=1);
                         <p class="price-desc mt-3 flex-grow-1">
                             The search includes Federal, State, and Common Law databases, as well as international databases covering Canada, the United Kingdom, the European Union, and WIPO.
                         </p>
-                        <a href="comprehensive-search.php" class="btn btn-outline-navy w-100">
+                        <a href="comprehensive-search" class="btn btn-outline-navy w-100">
                             View More
                         </a>
                     </div>
@@ -403,7 +403,7 @@ declare(strict_types=1);
                 </ul>
             </div>
             <div class="col-lg-7">
-                <form class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                <form class="form-shell" action="form-submit" method="POST" data-server-submit novalidate>
                     <?php render_form_security_fields('trademark-search'); ?>
                     <div class="form-body">
                         <div class="row g-3">
@@ -466,11 +466,11 @@ declare(strict_types=1);
                                     <input class="form-check-input" type="checkbox" id="c1" name="consent" required>
                                     <label class="form-check-label form-note" for="c1">
                                         I agree to the
-                                        <a href="terms.php">
+                                        <a href="terms">
                                             Terms
                                         </a>
                                         and
-                                        <a href="privacy-policy.php">
+                                        <a href="privacy-policy">
                                             Privacy Policy
                                         </a>
                                         .
@@ -690,7 +690,7 @@ declare(strict_types=1);
                 <p class="mb-4">
                     Register your trademark with USA Trademark Expert starting at $35 only.
                 </p>
-                <a href="trademark-registration.php" class="btn btn-accent btn-lg btn-icon">
+                <a href="trademark-registration" class="btn btn-accent btn-lg btn-icon">
                     Get Started Now
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />

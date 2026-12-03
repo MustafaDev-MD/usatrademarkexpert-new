@@ -7,7 +7,7 @@ declare(strict_types=1);
     <section class="page-hero">
         <div class="container text-center">
             <div class="breadcrumb-ms">
-                <a href="index.php">
+                <a href="./">
                     Home
                 </a>
                 / Pricing
@@ -86,7 +86,7 @@ declare(strict_types=1);
                                 </span>
                             </li>
                         </ul>
-                        <a href="trademark-registration.php" class="btn btn-outline-navy w-100">
+                        <a href="trademark-registration" class="btn btn-outline-navy w-100">
                             Let&rsquo;s Get Started
                         </a>
                     </div>
@@ -194,7 +194,7 @@ declare(strict_types=1);
                                 </strong>
                             </li>
                         </ul>
-                        <a href="trademark-registration.php" class="btn btn-primary w-100">
+                        <a href="trademark-registration" class="btn btn-primary w-100">
                             Let&rsquo;s Get Started
                         </a>
                     </div>
@@ -310,7 +310,7 @@ declare(strict_types=1);
                                 </strong>
                             </li>
                         </ul>
-                        <a href="trademark-registration.php" class="btn btn-outline-navy w-100">
+                        <a href="trademark-registration" class="btn btn-outline-navy w-100">
                             Let&rsquo;s Get Started
                         </a>
                     </div>
@@ -810,7 +810,7 @@ declare(strict_types=1);
                             Answers from a real trademark specialist
                         </li>
                     </ul>
-                    <a href="contact.php" class="btn btn-primary btn-lg btn-icon">
+                    <a href="contact" class="btn btn-primary btn-lg btn-icon">
                         Book a free consultation
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />

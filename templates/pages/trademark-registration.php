@@ -8,11 +8,11 @@ declare(strict_types=1);
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <div class="breadcrumb-ms">
-                    <a href="index.php">
+                    <a href="./">
                         Home
                     </a>
                     /
-                    <a href="index.php#services">
+                    <a href="./#services">
                         Services
                     </a>
                     / Trademark Registration
@@ -42,7 +42,7 @@ declare(strict_types=1);
                     </li>
                 </ul>
                 <div class="hero-cta-row mt-4">
-                    <a href="contact.php" class="btn btn-primary btn-lg btn-icon">
+                    <a href="contact" class="btn btn-primary btn-lg btn-icon">
                         Start Your Filing
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -68,7 +68,7 @@ declare(strict_types=1);
     <div class="container">
         <div class="row g-5">
             <div class="col-lg-7">
-                <form id="regForm" class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                <form id="regForm" class="form-shell" action="form-submit" method="POST" data-server-submit novalidate>
                     <?php render_form_security_fields('trademark-registration'); ?>
                     <div class="stepper">
                         <div class="sp active">
@@ -335,11 +335,11 @@ declare(strict_types=1);
                                 <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
                                 <label class="form-check-label form-note" for="consent">
                                     I agree to be contacted about my trademark and accept the
-                                    <a href="terms.php">
+                                    <a href="terms">
                                         Terms
                                     </a>
                                     &amp;
-                                    <a href="privacy-policy.php">
+                                    <a href="privacy-policy">
                                         Privacy Policy
                                     </a>
                                     .
@@ -434,7 +434,7 @@ declare(strict_types=1);
                         <p class="form-note mb-3">
                             Speak with a trademark specialist before you file — free of charge.
                         </p>
-                        <a href="contact.php" class="btn btn-outline-navy btn-sm">
+                        <a href="contact" class="btn btn-outline-navy btn-sm">
                             Book a free consultation
                         </a>
                     </div>
@@ -676,14 +676,14 @@ declare(strict_types=1);
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
-                    <a href="contact.php" class="btn btn-primary btn-icon ">
+                    <a href="contact" class="btn btn-primary btn-icon ">
                         Get Started
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
-                    <a href="about.php" class="btn btn-outline-navy btn-lg">
+                    <a href="about" class="btn btn-outline-navy btn-lg">
                         Learn More
                     </a>
                 </div>
@@ -828,7 +828,7 @@ declare(strict_types=1);
                             </div>
                         </div>
                     </div>
-                    <a href="trademark-search.php" class="btn btn-outline-navy mt-4">
+                    <a href="trademark-search" class="btn btn-outline-navy mt-4">
                         View More
                     </a>
                 </div>

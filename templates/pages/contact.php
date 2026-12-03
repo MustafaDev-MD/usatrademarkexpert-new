@@ -6,7 +6,7 @@ declare(strict_types=1);
 <section class="page-hero">
     <div class="container text-center">
         <div class="breadcrumb-ms">
-            <a href="index.php">
+            <a href="./">
                 Home
             </a>
             / Contact
@@ -150,7 +150,7 @@ declare(strict_types=1);
                 </div>
             </div>
             <div class="col-lg-7">
-                <form id="contact-form" class="form-shell" action="form-submit.php" method="POST" data-server-submit novalidate>
+                <form id="contact-form" class="form-shell" action="form-submit" method="POST" data-server-submit novalidate>
                     <?php render_form_security_fields('contact'); ?>
                     <div class="form-body">
                         <div class="row g-3">
@@ -226,11 +226,11 @@ declare(strict_types=1);
                                     <input class="form-check-input" type="checkbox" id="c1" name="consent" required>
                                     <label class="form-check-label form-note" for="c1">
                                         I agree to the
-                                        <a href="terms.php">
+                                        <a href="terms">
                                             Terms
                                         </a>
                                         and
-                                        <a href="privacy-policy.php">
+                                        <a href="privacy-policy">
                                             Privacy Policy
                                         </a>
                                         .

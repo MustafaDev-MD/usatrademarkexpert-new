@@ -6,7 +6,7 @@ declare(strict_types=1);
 <section class="page-hero">
     <div class="container">
         <div class="breadcrumb-ms">
-            <a href="index.php">
+            <a href="./">
                 Home
             </a>
             / Privacy Policy

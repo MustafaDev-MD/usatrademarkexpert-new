@@ -30,14 +30,14 @@ declare(strict_types=1);
                         + federal fees
                     </p> -->
                     <div class="hero-cta-row">
-                        <a href="trademark-registration.php" class="btn btn-primary btn-lg btn-icon">
+                        <a href="trademark-registration" class="btn btn-primary btn-lg btn-icon">
                             Register My Trademark
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14" />
                                 <path d="M13 6l6 6-6 6" />
                             </svg>
                         </a>
-                        <a href="about.php" class="btn btn-outline-navy btn-lg">
+                        <a href="about" class="btn btn-outline-navy btn-lg">
                             Learn More
                         </a>
                     </div>
@@ -206,7 +206,7 @@ declare(strict_types=1);
                         </div>
                     <?php endif; ?>
                 </div>
-                <a href="trademark-registration.php" class="btn btn-primary btn-lg btn-icon howto-cta reveal d2">
+                <a href="trademark-registration" class="btn btn-primary btn-lg btn-icon howto-cta reveal d2">
                     Begin step one
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />
@@ -707,7 +707,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php#apply" class="btn btn-outline-navy w-100">
+                    <a href="trademark-registration#apply" class="btn btn-outline-navy w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -754,7 +754,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php#apply" class="btn btn-primary w-100">
+                    <a href="trademark-registration#apply" class="btn btn-primary w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -809,7 +809,7 @@ declare(strict_types=1);
                             </span>
                         </li>
                     </ul>
-                    <a href="trademark-registration.php#apply" class="btn btn-outline-navy w-100">
+                    <a href="trademark-registration#apply" class="btn btn-outline-navy w-100">
                         Let&rsquo;s Get Started
                     </a>
                 </div>
@@ -817,7 +817,7 @@ declare(strict_types=1);
         </div>
         <p class="text-center mt-4 form-note">
             Need to compare in detail?
-            <a href="index.php#pricing">
+            <a href="./#pricing">
                 See the full pricing breakdown →
             </a>
         </p>
@@ -1028,7 +1028,7 @@ declare(strict_types=1);
             </div>
             <div class="row g-4">
                 <div class="col-md-6 col-lg-4">
-                    <a href="trademark-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                    <a href="trademark-registration" class="card-ms d-block reveal d1" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" />
@@ -1051,7 +1051,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="trademark-search.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                    <a href="trademark-search" class="card-ms d-block reveal d2" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <circle cx="11" cy="11" r="7" />
@@ -1074,7 +1074,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="comprehensive-search.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
+                    <a href="comprehensive-search" class="card-ms d-block reveal d3" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <circle cx="12" cy="12" r="9" />
@@ -1098,7 +1098,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="trademark-monitoring.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                    <a href="trademark-monitoring" class="card-ms d-block reveal d1" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M12 12l7-4" />
@@ -1123,7 +1123,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="office-action-response.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                    <a href="office-action-response" class="card-ms d-block reveal d2" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
@@ -1148,7 +1148,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="trademark-renewal.php" class="card-ms d-block reveal d3" style="text-decoration:none;">
+                    <a href="trademark-renewal" class="card-ms d-block reveal d3" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M3 12a9 9 0 0 1 15-6.7L21 8" />
@@ -1173,7 +1173,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="international-registration.php" class="card-ms d-block reveal d1" style="text-decoration:none;">
+                    <a href="international-registration" class="card-ms d-block reveal d1" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <circle cx="12" cy="12" r="9" />
@@ -1197,7 +1197,7 @@ declare(strict_types=1);
                     </a>
                 </div>
                 <div class="col-md-6 col-lg-4">
-                    <a href="copyright-registration.php" class="card-ms d-block reveal d2" style="text-decoration:none;">
+                    <a href="copyright-registration" class="card-ms d-block reveal d2" style="text-decoration:none;">
                         <div class="card-ic">
                             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M7 7h4v6a4 4 0 0 1-4 4" />
@@ -1345,7 +1345,7 @@ declare(strict_types=1);
                 <div class="card-ms">
                     <h3 class="mb-3">Understand Your Service Before You Start</h3>
                     <p class="mb-3">USA Trademark Expert provides informational tools and administrative document support. An inquiry or package selection does not create an attorney-client relationship. Confirm any attorney involvement, the provider and engagement terms separately before relying on legal advice or representation. Government agencies decide whether to approve an application.</p>
-                    <a href="terms.php">Review the service terms</a>
+                    <a href="terms">Review the service terms</a>
                 </div>
             </div>
         </div>
@@ -1400,7 +1400,7 @@ declare(strict_types=1);
                                 Stays in force as long as it's used and renewed (every 10 years)
                             </li>
                         </ul>
-                        <a href="trademark-registration.php" class="card-link mt-2">
+                        <a href="trademark-registration" class="card-link mt-2">
                             Register a trademark
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14" />
@@ -1434,7 +1434,7 @@ declare(strict_types=1);
                                 Generally lasts the author's lifetime plus 70 years
                             </li>
                         </ul>
-                        <a href="copyright-registration.php" class="card-link mt-2">
+                        <a href="copyright-registration" class="card-link mt-2">
                             Register a copyright
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14" />
@@ -1485,7 +1485,7 @@ declare(strict_types=1);
                             End-to-End Tracking: Stay updated with continuous monitoring and complete lifecycle management.
                         </li>
                     </ul>
-                    <a href="trademark-registration.php" class="card-link mt-2">
+                    <a href="trademark-registration" class="card-link mt-2">
                         Register a trademark
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -1513,7 +1513,7 @@ declare(strict_types=1);
                             Generally lasts the author's lifetime plus 70 years
                         </li>
                     </ul>
-                    <a href="copyright-registration.php" class="card-link mt-2">
+                    <a href="copyright-registration" class="card-link mt-2">
                         Register a copyright
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -1649,7 +1649,7 @@ declare(strict_types=1);
                                 The application lists the wrong class or an improper specimen
                             </li>
                         </ul>
-                        <a href="comprehensive-search.php" class="btn btn-primary btn-icon mt-2">
+                        <a href="comprehensive-search" class="btn btn-primary btn-icon mt-2">
                             Check your mark first
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M5 12h14" />
@@ -1680,7 +1680,7 @@ declare(strict_types=1);
                     <p class="section-lede">
                         Still curious? Our specialists are one call away.
                     </p>
-                    <a href="contact.php" class="btn btn-outline-navy btn-icon mt-2">
+                    <a href="contact" class="btn btn-outline-navy btn-icon mt-2">
                         Talk to a specialist
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />

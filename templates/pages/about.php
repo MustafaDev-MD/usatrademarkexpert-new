@@ -8,7 +8,7 @@ declare(strict_types=1);
         <div class="row align-items-center g-4">
             <div class="col-lg-7">
                 <div class="breadcrumb-ms">
-                    <a href="index.php">
+                    <a href="./">
                         Home
                     </a>
                     / About
@@ -28,7 +28,7 @@ declare(strict_types=1);
                 <p class="lede">
                     We simplify federal IP law to help entrepreneurs, small businesses, and growing enterprises secure nationwide ownership and defend what they build.
                 </p>
-                <a href="contact.php" class="btn btn-primary btn-icon mt-2">
+                <a href="contact" class="btn btn-primary btn-icon mt-2">
                     Contact Us
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />
@@ -147,7 +147,7 @@ declare(strict_types=1);
                     <p class="mb-0">
                         Our clear, fixed-rate packages eliminate hidden legal fees so you know your exact costs upfront.
                     </p>
-                    <a href="trademark-registration.php" class="card-link mt-2">
+                    <a href="trademark-registration" class="card-link mt-2">
                         Explore Our Services
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -177,7 +177,7 @@ declare(strict_types=1);
                     <p class="mb-0">
                         Every application undergoes thorough pre-filing review to maximize USPTO approval odds and avoid errors.
                     </p>
-                    <a href="about.php" class="card-link mt-2">
+                    <a href="about" class="card-link mt-2">
                         View Our Strategy
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -203,7 +203,7 @@ declare(strict_types=1);
                     <p class="mb-0">
                         From handling office actions to tracking renewal deadlines, we protect your trademark every step of the way.
                     </p>
-                    <a href="contact.php" class="card-link mt-2">
+                    <a href="contact" class="card-link mt-2">
                         Contact Our Experts
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
@@ -234,14 +234,14 @@ declare(strict_types=1);
                 </p>
 
                 <div class="d-flex flex-wrap gap-2">
-                    <a href="contact.php" class="btn btn-primary btn-icon ">
+                    <a href="contact" class="btn btn-primary btn-icon ">
                         Partner With Us
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="M13 6l6 6-6 6" />
                         </svg>
                     </a>
-                    <a href="trademark-registration.php" class="btn btn-outline-navy btn-lg">
+                    <a href="trademark-registration" class="btn btn-outline-navy btn-lg">
                         Our Services
                     </a>
                 </div>

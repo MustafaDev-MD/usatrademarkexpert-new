@@ -2,14 +2,14 @@
     <div class="container">
         <div class="row g-4">
             <div class="col-lg-4 col-md-6 pe-lg-5">
-                <a href="index.php" class="foot-brand">
+                <a href="./" class="foot-brand">
                     <img src="assets/img/usa-trademark-logo-white.png" alt="USA Trademark Expert" class="brand-logo brand-logo-foot">
                 </a>
                 <p class="footer-disclosure">
                     USA Trademark Expert is dedicated to providing businesses with dependable, efficient, and affordable trademark protection services where quality is our top priority. Please note that USA Trademark Expert offers software and informational tools only—we do not provide legal advice, engage in legal representation, or operate as a &quot;lawyer referral service.&quot; Please review our
-                    <a href="https://usatrademarkexpert.com/privacy-settings?tab=terms-of-service"><strong>Terms of Service</strong></a>
+                    <a href="https://usatrademarkexpert.com/terms"><strong>Terms of Service</strong></a>
                     and
-                    <a href="https://usatrademarkexpert.com/privacy-settings?tab=privacy-policy"><strong>Privacy Policy</strong></a>
+                    <a href="https://usatrademarkexpert.com/privacy-policy"><strong>Privacy Policy</strong></a>
                     before using our platform.
                 </p>
                 <!-- <div class="d-flex gap-2 mt-3">
@@ -34,28 +34,28 @@
                 <h6>
                     Services
                 </h6>
-                <a class="foot-link" href="trademark-registration.php">
+                <a class="foot-link" href="trademark-registration">
                     Trademark Registration
                 </a>
-                <a class="foot-link" href="trademark-search.php">
+                <a class="foot-link" href="trademark-search">
                     Free Trademark Search
                 </a>
-                <a class="foot-link" href="comprehensive-search.php">
+                <a class="foot-link" href="comprehensive-search">
                     Comprehensive Search
                 </a>
-                <a class="foot-link" href="trademark-monitoring.php">
+                <a class="foot-link" href="trademark-monitoring">
                     Trademark Monitoring
                 </a>
-                <a class="foot-link" href="office-action-response.php">
+                <a class="foot-link" href="office-action-response">
                     Office Action Response
                 </a>
-                <a class="foot-link" href="trademark-renewal.php">
+                <a class="foot-link" href="trademark-renewal">
                     Trademark Renewal
                 </a>
-                <a class="foot-link" href="international-registration.php">
+                <a class="foot-link" href="international-registration">
                     International Registration
                 </a>
-                <a class="foot-link" href="copyright-registration.php">
+                <a class="foot-link" href="copyright-registration">
                     Copyright Registration
                 </a>
             </div>
@@ -63,19 +63,19 @@
                 <h6>
                     Company
                 </h6>
-                <a class="foot-link" href="about.php">
+                <a class="foot-link" href="about">
                     About Us
                 </a>
-                <a class="foot-link" href="index.php#pricing">
+                <a class="foot-link" href="./#pricing">
                     Pricing
                 </a>
-                <a class="foot-link" href="faq.php">
+                <a class="foot-link" href="faq">
                     FAQ
                 </a>
-                <a class="foot-link" href="contact.php">
+                <a class="foot-link" href="contact">
                     Contact
                 </a>
-                <a class="foot-link" href="trademark-search.php">
+                <a class="foot-link" href="trademark-search">
                     Free Search
                 </a>
             </div>
@@ -135,10 +135,10 @@
                 USA Trademark Expert, LLC. All rights reserved.
             </span>
             <span class="footer-legal-links d-flex gap-3">
-                <a class="foot-link d-inline p-0" href="privacy-policy.php">
+                <a class="foot-link d-inline p-0" href="privacy-policy">
                     Privacy Policy
                 </a>
-                <a class="foot-link d-inline p-0" href="terms.php">
+                <a class="foot-link d-inline p-0" href="terms">
                     Terms &amp; Conditions
                 </a>
             </span>

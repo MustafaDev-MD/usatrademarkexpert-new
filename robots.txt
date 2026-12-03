@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /form-submit
+Disallow: /config/
+Disallow: /includes/
+Disallow: /templates/
+
+Sitemap: https://usatrademarkexpert.com/sitemap.xml

@@ -150,7 +150,7 @@
             }
             $form.find(".is-invalid").removeClass("is-invalid");
             $btn.prop("disabled", true).html("Sending…");
-            fetch($form.attr("action") || "form-submit.php", {
+            fetch($form.attr("action") || "form-submit", {
                 method: "POST",
                 body: new FormData($form[0]),
                 headers: { "Accept": "application/json", "X-Requested-With": "XMLHttpRequest" },
