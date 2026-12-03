@@ -37,6 +37,9 @@ jobs:
             echo "Deploying latest code..."
             git reset --hard origin/main
 
+            echo "Installing PHP dependencies..."
+            composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+
             echo "Deployment successful!"
             DEPLOY
  

@@ -375,14 +375,7 @@ declare(strict_types=1);
                         <!--  </div>-->
                         <!--</div>-->
                     </div>
-                    <!-- Success -->
-                    <!--<div class="form-success">-->
-                    <!--  <div class="fs-ic"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>-->
-                    <!--  <h3>Application received!</h3>-->
-                    <!--  <p class="mb-1">Thanks — a USA Trademark Expert specialist will email you within one business day to confirm your details and next steps.</p>-->
-                    <!--  <p class="form-note">Check your inbox for a confirmation from support@usatrademarkexpert.com.</p>-->
-                    <!--  <a href="index.php" class="btn btn-primary mt-2">Back to Home</a>-->
-                    <!--</div>-->
+                    <?php render_component('form-success'); ?>
                 </form>
             </div>
             <div class="col-lg-5">

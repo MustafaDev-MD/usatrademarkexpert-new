@@ -28,7 +28,7 @@ declare(strict_types=1);
 <section class="section">
     <div class="container">
         <div class="row g-4 mb-5">
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card-ms text-center reveal d1">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/phone.svg" alt="Phone contact" width="26" height="26">
@@ -46,7 +46,7 @@ declare(strict_types=1);
                     </p>
                 </div>
             </div>
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card-ms text-center reveal d2">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/email.svg" alt="Email contact" width="26" height="26">
@@ -64,7 +64,7 @@ declare(strict_types=1);
                     </p>
                 </div>
             </div>
-            <div class="col-md-3">
+            <div class="col-md-4">
                 <div class="card-ms text-center reveal d3">
                     <div class="card-ic mx-auto">
                         <img src="assets/img/usatrademark-old/contact/live-chat.svg" alt="Live chat" width="26" height="26">
@@ -81,7 +81,7 @@ declare(strict_types=1);
                         Click here for a live session
                     </p>
                 </div>
-            </div>
+            <!-- </div>
             <div class="col-md-3">
                 <div class="card-ms text-center reveal d3">
                     <div class="card-ic mx-auto">
@@ -99,7 +99,7 @@ declare(strict_types=1);
                         Sacramento, CA 95821
                     </p>
                 </div>
-            </div>
+            </div> -->
         </div>
         <div class="row g-5 align-items-start">
             <div class="col-lg-5 reveal">
@@ -127,9 +127,9 @@ declare(strict_types=1);
                         Honest guidance on your best next step
                     </li>
                 </ul>
-                <div class="hero-photo mt-4 reveal" style="aspect-ratio:16/10;">
+                <!-- <div class="hero-photo mt-4 reveal" style="aspect-ratio:16/10;">
                     <img src="assets/photo.php?p=businesswoman&w=800" alt="A USA Trademark Expert trademark specialist ready to help" loading="lazy">
-                </div>
+                </div> -->
                 <div class="guarantee mt-4">
                     <span class="g-ic">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -142,9 +142,9 @@ declare(strict_types=1);
                             Headquarters
                         </h4>
                         <p class="mb-0 form-note">
-                            500 Market Street, Suite 400
+                            3550 Watt Ave,
                             <br>
-                            Wilmington, DE 19801
+                            Sacramento, CA 95821
                         </p>
                     </div>
                 </div>

@@ -41,7 +41,8 @@ All website enquiry forms submit to `form-submit.php`. The endpoint validates re
 1. Create a mailbox for the website in Hostinger Email.
 2. Copy `.env.example` to `.env` in `public_html` and enter the mailbox address and password. Keep `.env` out of Git; `.gitignore` excludes it and `.htaccess` denies web requests for it.
 3. Set `MAIL_TO_ADDRESS` to the mailbox that should receive enquiries. The default is `legal@usatrademarkexpert.com`.
-4. Submit a test enquiry from the contact page and confirm both the notification and visitor receipt arrive.
+4. Install the Composer dependencies with `composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader`. The Hostinger deploy workflow runs this after updating the repository so PHPMailer is available.
+5. Submit a test enquiry from the contact page and confirm both the notification and visitor receipt arrive.
 
 The default SMTP settings are `smtp.hostinger.com`, port `465`, SSL. Use port `587` and `SMTP_ENCRYPTION=tls` if Hostinger instructs you to switch to STARTTLS. Use the full mailbox address as `SMTP_USERNAME` and its mailbox password as `SMTP_PASSWORD`. Hostinger lists the mailbox's connection settings under **Emails → Manage → Connect Apps & Devices**.
 

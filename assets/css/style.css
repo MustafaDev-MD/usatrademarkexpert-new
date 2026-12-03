@@ -1714,12 +1714,15 @@ p {
 }
 
 .form-trap {
-    position: absolute !important;
+    position: fixed !important;
+    left: -10000px !important;
+    top: 0 !important;
     width: 1px !important;
     height: 1px !important;
     margin: -1px !important;
     overflow: hidden !important;
-    clip: rect(0, 0, 0, 0) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
     white-space: nowrap !important;
 }
 
@@ -1731,9 +1734,9 @@ p {
 }
 
 .form-server-feedback.alert-success {
-    color: #5D2706;
-    background: #FFF4E4;
-    border: 1px solid #FFC56B;
+    color: #14532d;
+    background: #f0fdf4;
+    border: 1px solid #86efac;
 }
 
 .form-server-feedback.alert-danger {
@@ -1856,11 +1859,16 @@ textarea.form-control {
     height: 76px;
     margin: 0 auto 1.2rem;
     border-radius: 50%;
-    background: var(--ms-green-soft);
-    color: var(--ms-green);
+    background: #dcfce7;
+    color: #15803d;
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.form-success h3,
+.form-success .form-note {
+    color: #166534;
 }
 
 /* ============================================================

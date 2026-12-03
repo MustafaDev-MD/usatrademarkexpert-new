@@ -176,6 +176,11 @@
                 if ($success.length) {
                     $success.find("h3").first().text("Request received!");
                     $success.find("p").first().text(result.data.message || "Your request has been sent successfully.");
+                    $success.find(".form-note").first().text(
+                        (result.data.message || "").indexOf("confirmation email is on its way") !== -1
+                            ? "Check your inbox for our confirmation."
+                            : "Our team will follow up with you shortly."
+                    );
                     $form.find(".form-body, .stepper").slideUp(250);
                     $success.fadeIn(350).css("display", "block");
                 } else {

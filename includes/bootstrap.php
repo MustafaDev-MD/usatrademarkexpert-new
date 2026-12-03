@@ -28,7 +28,7 @@ function render_form_security_fields(string $formName): void
 {
     echo '<input type="hidden" name="csrf_token" value="' . site_escape(site_csrf_token()) . '">';
     echo '<input type="hidden" name="form_name" value="' . site_escape($formName) . '">';
-    echo '<div class="form-trap" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>';
+    echo '<div class="form-trap" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>';
 }
 
 /** Render a public page using its metadata, page template, and shared layout. */

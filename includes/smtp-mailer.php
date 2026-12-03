@@ -1,7 +1,11 @@
 <?php
 declare(strict_types=1);
 
-/** Read SMTP configuration from process variables or a private local .env file. */
+use PHPMailer\PHPMailer\PHPMailer;
+
+require_once dirname(__DIR__) . '/vendor/autoload.php';
+
+/** Read SMTP configuration from process variables or the private project .env file. */
 function site_mail_config(): array
 {
     static $config;
@@ -40,7 +44,7 @@ function site_mail_config(): array
     return $config;
 }
 
-/** Send one UTF-8 multipart message over authenticated SMTP. */
+/** Send one UTF-8 multipart message using PHPMailer and the configured SMTP server. */
 function site_smtp_send(string $toEmail, string $toName, string $subject, string $html, string $text, ?string $replyTo = null): void
 {
     $config = site_mail_config();
@@ -53,104 +57,40 @@ function site_smtp_send(string $toEmail, string $toName, string $subject, string
         throw new RuntimeException('SMTP sender or recipient address is invalid.');
     }
 
-    $host = $config['host'];
-    $port = $config['port'] > 0 ? $config['port'] : 465;
-    $encryption = $config['encryption'];
-    $remote = ($encryption === 'ssl' ? 'ssl://' : 'tcp://') . $host . ':' . $port;
-    $context = stream_context_create(['ssl' => [
-        'verify_peer' => true,
-        'verify_peer_name' => true,
-        'peer_name' => $host,
-        'SNI_enabled' => true,
-    ]]);
-    $socket = @stream_socket_client($remote, $errorCode, $errorMessage, 15, STREAM_CLIENT_CONNECT, $context);
-    if (!is_resource($socket)) {
-        throw new RuntimeException('Could not connect to the SMTP server.');
-    }
-    stream_set_timeout($socket, 15);
-
-    $writeAll = static function (string $data) use ($socket): void {
-        $length = strlen($data);
-        $written = 0;
-        while ($written < $length) {
-            $chunkLength = fwrite($socket, substr($data, $written));
-            if ($chunkLength === false || $chunkLength === 0) {
-                throw new RuntimeException('Could not write to the SMTP connection.');
-            }
-            $written += $chunkLength;
-        }
-    };
-
-    $expect = static function (array $accepted) use ($socket): string {
-        $response = '';
-        do {
-            $line = fgets($socket, 515);
-            if ($line === false) {
-                throw new RuntimeException('SMTP server closed the connection unexpectedly.');
-            }
-            $response .= $line;
-            $continue = isset($line[3]) && $line[3] === '-';
-        } while ($continue);
-
-        $code = (int) substr($response, 0, 3);
-        if (!in_array($code, $accepted, true)) {
-            throw new RuntimeException('SMTP server rejected a mail operation (' . $code . ').');
-        }
-        return $response;
-    };
-    $command = static function (string $value, array $accepted) use ($writeAll, $expect): string {
-        if (str_contains($value, "\r") || str_contains($value, "\n")) {
-            throw new RuntimeException('Could not send an SMTP command.');
-        }
-        $writeAll($value . "\r\n");
-        return $expect($accepted);
-    };
-
+    $mailer = new PHPMailer(true);
     try {
-        $expect([220]);
-        $helo = preg_replace('/[^A-Za-z0-9.-]/', '', (string) ($_SERVER['SERVER_NAME'] ?? 'localhost')) ?: 'localhost';
-        $command('EHLO ' . $helo, [250]);
-        if ($encryption === 'tls' || $encryption === 'starttls') {
-            $command('STARTTLS', [220]);
-            if (stream_socket_enable_crypto($socket, true, STREAM_CRYPTO_METHOD_TLS_CLIENT) !== true) {
-                throw new RuntimeException('Could not establish encrypted SMTP transport.');
-            }
-            $command('EHLO ' . $helo, [250]);
-        } elseif ($encryption !== 'ssl') {
+        $mailer->isSMTP();
+        $mailer->Host = $config['host'];
+        $mailer->Port = $config['port'] > 0 ? $config['port'] : 465;
+        $mailer->SMTPAuth = true;
+        $mailer->Username = $config['username'];
+        $mailer->Password = $config['password'];
+        $mailer->Timeout = 20;
+        $mailer->SMTPKeepAlive = false;
+
+        if ($config['encryption'] === 'ssl') {
+            $mailer->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
+        } elseif (in_array($config['encryption'], ['tls', 'starttls'], true)) {
+            $mailer->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+        } else {
             throw new RuntimeException('SMTP_ENCRYPTION must be ssl, tls, or starttls.');
         }
 
-        $command('AUTH LOGIN', [334]);
-        $command(base64_encode($config['username']), [334]);
-        $command(base64_encode($config['password']), [235]);
-        $command('MAIL FROM:<' . $config['from_email'] . '>', [250]);
-        $command('RCPT TO:<' . $toEmail . '>', [250, 251]);
-        $command('DATA', [354]);
-
-        $boundary = '=_utm_' . bin2hex(random_bytes(16));
-        $fromName = '=?UTF-8?B?' . base64_encode($config['from_name']) . '?=';
-        $safeSubject = '=?UTF-8?B?' . base64_encode(str_replace(["\r", "\n"], '', $subject)) . '?=';
-        $headers = [
-            'Date: ' . date(DATE_RFC2822),
-            'From: ' . $fromName . ' <' . $config['from_email'] . '>',
-            'To: ' . '=?UTF-8?B?' . base64_encode($toName) . '?= <' . $toEmail . '>',
-            'Subject: ' . $safeSubject,
-            'MIME-Version: 1.0',
-            'Content-Type: multipart/alternative; boundary="' . $boundary . '"',
-        ];
+        $mailer->CharSet = PHPMailer::CHARSET_UTF8;
+        $mailer->Encoding = PHPMailer::ENCODING_BASE64;
+        $mailer->setFrom($config['from_email'], $config['from_name']);
+        $mailer->addAddress($toEmail, $toName);
         if ($replyTo !== null && filter_var($replyTo, FILTER_VALIDATE_EMAIL)) {
-            $headers[] = 'Reply-To: ' . $replyTo;
+            $mailer->addReplyTo($replyTo);
         }
-        $body = implode("\r\n", $headers) . "\r\n\r\n";
-        $body .= '--' . $boundary . "\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n";
-        $body .= rtrim(chunk_split(base64_encode($text))) . "\r\n";
-        $body .= '--' . $boundary . "\r\nContent-Type: text/html; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n";
-        $body .= rtrim(chunk_split(base64_encode($html))) . "\r\n--" . $boundary . "--\r\n";
-        $body = preg_replace('/(^|\r\n)\./', '$1..', $body) ?? $body;
-        $writeAll($body . ".\r\n");
-        $expect([250]);
-        $command('QUIT', [221]);
-    } finally {
-        fclose($socket);
+        $mailer->Subject = $subject;
+        $mailer->isHTML(true);
+        $mailer->Body = $html;
+        $mailer->AltBody = $text;
+        $mailer->send();
+    } catch (Throwable $exception) {
+        // Keep SMTP diagnostics in the local/server log, never in the public response.
+        $detail = $mailer->ErrorInfo !== '' ? $mailer->ErrorInfo : $exception->getMessage();
+        throw new RuntimeException('PHPMailer send failed: ' . $detail, (int) $exception->getCode(), $exception);
     }
 }
