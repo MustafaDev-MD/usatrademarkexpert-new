@@ -309,7 +309,7 @@ p {
 /* SVG wordmark (452.7 x 95.2). Height-driven so it scales cleanly. */
 
 .brand-logo {
-    height: 44px;
+    height: 50px;
     width: auto;
     display: block;
 }
@@ -380,13 +380,20 @@ p {
     background: var(--ms-cream);
 }
 
+.ms-nav .dropdown-item:focus,
+.ms-nav .dropdown-item.active,
+.ms-nav .dropdown-item:active {
+    color: var(--ms-ink);
+    background: var(--ms-cream);
+}
+
 .ms-nav .dropdown-item .di-ic {
     width: 34px;
     height: 34px;
     flex: none;
     border-radius: 9px;
     background: var(--ms-red-soft);
-    color: var(--ms-red);
+    color: var(--ms-ink);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -637,6 +644,7 @@ p {
     display: block;
     aspect-ratio:16/10;
     border-radius: var(--ms-radius-lg);
+    background: linear-gradient(135deg, var(--ms-section-bg), var(--ms-cream));
 }
 
 .hero-card {
@@ -925,7 +933,7 @@ p {
     align-items: center;
     justify-content: center;
     background: var(--ms-red-soft);
-    color: var(--ms-red);
+    color: var(--ms-ink);
     margin-bottom: 1.2rem;
 }
 
@@ -993,8 +1001,8 @@ p {
     width: 22px;
     height: 22px;
     border-radius: 50%;
-    background: var(--ms-green-soft);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%230F9552' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+    background: var(--ms-cream-2);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%235D2706' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -1002,8 +1010,8 @@ p {
 /* crosslist — muted "x" markers for exclusions / pitfalls */
 
 .ticklist.crosslist li::before {
-    background: var(--ms-red-soft);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='%23C51D16' stroke-width='3.2' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
+    background: var(--ms-cream-2);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='%235D2706' stroke-width='3.2' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -1033,9 +1041,9 @@ p {
     font-family: var(--ms-head);
     font-weight: 700;
     font-size: 1.35rem;
-    color: #fff;
-    background: var(--ms-red);
-    box-shadow: 0 10px 22px rgba(255, 197, 107, .28);
+    color: var(--ms-ink);
+    background: var(--ms-cream-2);
+    box-shadow: 0 10px 22px rgba(55, 39, 30, .12);
     position: relative;
     z-index: 2;
 }
@@ -1188,7 +1196,7 @@ p {
 }
 
 .stat-lbl {
-    color: #d9d6e8;
+    color: var(--ms-section-bg);
     font-size: .95rem;
     margin-top: .4rem;
 }
@@ -1217,7 +1225,7 @@ p {
     flex: none;
     border-radius: 12px;
     background: var(--ms-red-soft);
-    color: var(--ms-red);
+    color: var(--ms-ink);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1398,8 +1406,8 @@ p {
     width: 18px;
     height: 18px;
     border-radius: 50%;
-    background: var(--ms-green-soft);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230F9552' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+    background: var(--ms-cream-2);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235D2706' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -1409,8 +1417,8 @@ p {
 }
 
 .price-feats li.off::before {
-    background: #FFE6D8;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%23b3aca1' stroke-width='3' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
+    background: var(--ms-cream-2);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 24 24' fill='none' stroke='%235D2706' stroke-width='3' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
 }
 
 /* hero mark search bar */
@@ -1802,8 +1810,8 @@ textarea.form-control {
 }
 
 .form-check-input:checked {
-    background-color: var(--ms-red);
-    border-color: var(--ms-red);
+    background-color: var(--ms-ink);
+    border-color: var(--ms-ink);
 }
 
 .form-note {
@@ -1834,7 +1842,7 @@ textarea.form-control {
 
 .stepper .sp.active .bar,
 .stepper .sp.done .bar {
-    background: var(--ms-red);
+    background: var(--ms-ink);
 }
 
 .stepper .sp .lbl {
@@ -1918,7 +1926,7 @@ textarea.form-control {
     height: 44px;
     border-radius: 12px;
     background: var(--ms-red-soft);
-    color: var(--ms-red);
+    color: var(--ms-ink);
     display: flex;
     align-items: center;
     justify-content: center;
