@@ -12,23 +12,23 @@
     --ms-cream-2: #FFE6D8;
     --ms-paper: #FFE6D8;
     --ms-section-bg: #FFF1EB;
-    --ms-line: #37271E;
-    --ms-line-2: #37271E;
+    --ms-line: #683B21;
+    --ms-line-2: #683B21;
     --ms-ink: #5D2706;
     --ms-navy: #5D2706;
-    --ms-navy-700: #37271E;
+    --ms-navy-700: #683B21;
     --ms-purple: #5D2706;
-    --ms-body: #37271E;
+    --ms-body: #683B21;
     --ms-muted: #5D2706;
     --ms-red: #FFC56B;
     --ms-red-600: #5D2706;
-    --ms-red-700: #37271E;
+    --ms-red-700: #683B21;
     --ms-red-soft: #FFE6D8;
     --ms-green: #5D2706;
     /* success / checks */
     --ms-green-soft: #FFE6D8;
     --ms-purple-soft: #FFE6D8;
-    --ms-border: #37271E;
+    --ms-border: #683B21;
     --ms-radius: 16px;
     --ms-radius-sm: 10px;
     --ms-radius-btn: 8px;
@@ -462,7 +462,7 @@ p {
 }
 
 .hero .text-gradient {
-    color: #37271E;
+    color: #683B21;
     -webkit-text-fill-color: currentColor;
     background: none;
 }
@@ -499,7 +499,7 @@ p {
 }
 
 .hero .btn-primary:hover {
-    background: #37271E;
+    background: #683B21;
     color: #FFE6D8;
 }
 
@@ -1305,7 +1305,7 @@ p {
     gap: .4rem;
     background: var(--ms-green-soft);
     color: var(--ms-green);
-    border: 1px solid #37271E;
+    border: 1px solid #683B21;
     border-radius: 100px;
     font-family: var(--ms-sans);
     font-weight: 600;
@@ -1497,7 +1497,7 @@ p {
 
 .mark-search-table {
     min-width: 620px;
-    color: #37271E;
+    color: #683B21;
     background: #fff;
     font-size: .88rem;
 }
@@ -1940,7 +1940,7 @@ textarea.form-control {
     gap: 1.1rem;
     align-items: center;
     background: var(--ms-green-soft);
-    border: 1px solid #37271E;
+    border: 1px solid #683B21;
     border-radius: var(--ms-radius);
     padding: 1.4rem 1.6rem;
 }
