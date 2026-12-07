@@ -21,18 +21,19 @@ jobs:
             bash --noprofile --norc <<'DEPLOY'
             set -e
 
-            SITE_DIR="$HOME/domains/usatrademarkexpert.com/public_html"
-            if [ ! -d "$SITE_DIR" ]; then
-              SITE_DIR="$HOME/domains/limitless-palegoldenrod-salmon-80.hostingersite.com/public_html"
-            fi
+            cd ~/domains/limitless-palegoldenrod-salmon-80.hostingersite.com/public_html
+            # SITE_DIR="$HOME/domains/usatrademarkexpert.com/public_html"
+            # if [ ! -d "$SITE_DIR" ]; then
+            #   SITE_DIR="$HOME/domains/limitless-palegoldenrod-salmon-80.hostingersite.com/public_html"
+            # fi
 
-            if [ ! -d "$SITE_DIR" ]; then
-              echo "Hostinger public_html was not found in either the live-domain or temporary-domain folder."
-              exit 1
-            fi
+            # if [ ! -d "$SITE_DIR" ]; then
+            #   echo "Hostinger public_html was not found in either the live-domain or temporary-domain folder."
+            #   exit 1
+            # fi
 
-            cd "$SITE_DIR"
-            echo "Using the available Hostinger public_html folder."
+            # cd "$SITE_DIR"
+            # echo "Using the available Hostinger public_html folder."
 
             if [ ! -d .git ]; then
               echo "Initializing Git in public_html..."
