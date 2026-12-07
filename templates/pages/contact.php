@@ -1,5 +1,4 @@
 <?php
-
 declare(strict_types=1);
 ?>
 
@@ -66,21 +65,28 @@ declare(strict_types=1);
             </div>
             <div class="col-md-4">
                 <div class="card-ms text-center reveal d3">
+
                     <div class="card-ic mx-auto">
-                        <img src="assets/img/usatrademark-old/contact/live-chat.svg" alt="Live chat" width="26" height="26">
+                        <img src="assets/img/usatrademark-old/contact/live-chat.svg"
+                            alt="Live chat" width="26" height="26">
                     </div>
-                    <h3>
-                        Live chat
-                    </h3>
+
+                    <h3>Live chat</h3>
+
                     <p class="mb-1">
-                        <a href="#" style="font-weight:600;">
+                        <a href="javascript:void(0);"
+                            style="font-weight:600;"
+                            style="cursor:pointer;" 
+                            onclick="Tawk_API.maximize();">
                             We'd love to talk
                         </a>
                     </p>
-                    <p class="form-note mb-0">
+
+                    <p class="form-note mb-0" style="cursor:pointer;" onclick="Tawk_API.maximize();">
                         Click here for a live session
                     </p>
                 </div>
+            </div>
             <!-- </div>
             <div class="col-md-3">
                 <div class="card-ms text-center reveal d3">
