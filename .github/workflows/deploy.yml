@@ -21,7 +21,7 @@ jobs:
             bash --noprofile --norc <<'DEPLOY'
             set -e
 
-            cd ~/domains/limitless-palegoldenrod-salmon-80.hostingersite.com/public_html
+            cd ~/domains/usatrademarkexpert.com/public_html
             # SITE_DIR="$HOME/domains/usatrademarkexpert.com/public_html"
             # if [ ! -d "$SITE_DIR" ]; then
             #   SITE_DIR="$HOME/domains/limitless-palegoldenrod-salmon-80.hostingersite.com/public_html"
