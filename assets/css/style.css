@@ -249,16 +249,16 @@ p {
 }
 
 .btn-ghost-light {
-    border: 1.5px solid rgba(255, 255, 255, .5);
-    color: #fff;
+    border: 1.5px solid var(--ms-navy);
+    color: var(--ms-navy);
     background: transparent;
     border-radius: 100px;
 }
 
 .btn-ghost-light:hover {
-    background: #FFC56B;
-    color: #5D2706;
-    border-color: #FFC56B;
+    background: var(--ms-navy);
+    color: #fff;
+    border-color: var(--ms-navy);
 }
 
 .btn-icon {
@@ -1654,7 +1654,7 @@ p {
    ============================================================ */
 
 .cta-band {
-    background: var(--ms-navy);
+    background: var(--ms-red);
     border-radius: var(--ms-radius-lg);
     padding: clamp(2.5rem, 5vw, 4rem);
     text-align: center;
@@ -1675,12 +1675,12 @@ p {
 }
 
 .cta-band h2 {
-    color: #fff;
+    color: var(--ms-navy);
     font-size: clamp(1.9rem, 3.6vw, 2.8rem);
 }
 
 .cta-band p {
-    color: #FFE6D8;
+    color: var(--ms-body);
     font-size: 1.12rem;
     max-width: 560px;
     margin: 0 auto 1.8rem;

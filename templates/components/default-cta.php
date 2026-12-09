@@ -1,7 +1,7 @@
 <section class="section-tight">
     <div class="container">
         <div class="cta-band reveal">
-            <span class="badge-soft mb-3" style="background:rgba(255,255,255,.14);color:#fff;">
+            <span class="badge-soft mb-3">
                 BEST AND FAIR PRICING
             </span>
             <h2>
